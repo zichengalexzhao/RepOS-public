@@ -60,5 +60,5 @@ ops/review test
 
 This is a curated public snapshot. Updates are reviewed before publication.
 The included Archivo and Hanken Grotesk fonts have their own OFL notices
-in `src/train/fonts`. The bundled Tailwind CSS license is in
-`TAILWIND-LICENSE.txt`.
+in `src/train/fonts`. The [Tailwind CSS notice](third-party/tailwindcss/LICENSE.txt)
+applies only to Tailwind CSS.
