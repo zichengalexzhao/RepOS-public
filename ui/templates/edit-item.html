@@ -1,0 +1,35 @@
+<div class="rounded-card border border-line bg-card p-[15px]">
+<div class="flex items-start gap-3">
+<div class="-mx-2.5 -mb-3.5 -mt-2.5 flex flex-col"><button aria-label="Move {lift} up" class="flex h-11 w-11 items-center justify-center rounded-[11px] text-ink-2 transition-colors hover:text-ink active:bg-press disabled:text-ink-disabled disabled:active:bg-transparent" {first} data-do="up:{i}"><svg aria-hidden="true" height="9" viewBox="0 0 13 9" width="13"><path d="M1 7.5L6.5 2 12 7.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></button><button aria-label="Move {lift} down" class="flex h-11 w-11 items-center justify-center rounded-[11px] text-ink-2 transition-colors hover:text-ink active:bg-press disabled:text-ink-disabled disabled:active:bg-transparent" {last} data-do="down:{i}"><svg aria-hidden="true" height="9" viewBox="0 0 13 9" width="13"><path d="M1 1.5L6.5 7 12 1.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></button>
+</div>
+<div class="min-w-0 flex-1">
+<div class="font-display text-base font-extrabold tracking-[-0.2px]">{lift}</div>
+<div class="mt-1.5 flex flex-wrap gap-1.5"><span class="rounded-[7px] border border-line bg-inset px-2 py-0.5 font-display text-xs font-bold text-ink-2">{muscle}</span><span class="rounded-[7px] border border-line bg-inset px-2 py-0.5 font-display text-xs font-bold text-ink-2">{gear}</span>
+</div>
+</div><button aria-label="Remove {lift}" class="tap-target flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-[9px] border border-transparent text-ink-3 transition-colors hover:border-danger-line hover:bg-danger-soft hover:text-danger active:border-danger-line active:bg-danger-soft active:text-danger" data-do="remove:{i}"><svg aria-hidden="true" height="13" viewBox="0 0 14 14" width="13"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button>
+</div>
+<div class="mt-3.5 grid grid-cols-1 gap-2 min-[360px]:grid-cols-2">
+<div class="flex flex-col rounded-[13px] border border-line bg-inset px-3 py-2.5">
+<div class="caption">Sets</div>
+<div aria-label="Sets" class="mt-auto flex items-center justify-between gap-1 pt-1.5" role="group"><button aria-label="Decrease sets" class="tap-target flex h-[30px] w-[30px] flex-shrink-0 items-center justify-center rounded-lg border border-line-strong bg-card text-[17px] font-medium text-ink transition-colors active:bg-press" data-do="sets-:{i}">−</button><span aria-live="off" class="font-display text-xl font-extrabold tabular-nums">{sets}</span><button aria-label="Increase sets" class="tap-target flex h-[30px] w-[30px] flex-shrink-0 items-center justify-center rounded-lg border border-line-strong bg-card text-[17px] font-medium text-ink transition-colors active:bg-press" data-do="sets+:{i}">+</button>
+</div>
+</div>
+<div class="flex flex-col rounded-[13px] border border-line bg-inset px-3 py-2.5">
+<div class="caption">Rep range</div>
+<div aria-label="Rep range in reps" class="mt-auto flex items-center justify-between gap-1 pt-1.5" role="group"><button aria-label="Decrease minimum reps" class="tap-target flex h-[30px] w-[30px] flex-shrink-0 items-center justify-center rounded-lg border border-line-strong bg-card text-[17px] font-medium text-ink transition-colors active:bg-press" data-do="min-:{i}">−</button><span aria-live="off" class="font-display text-lg font-extrabold tabular-nums">{min}</span><span class="font-bold text-ink-3">–</span><span aria-live="off" class="font-display text-lg font-extrabold tabular-nums">{max}</span><button aria-label="Increase maximum reps" class="tap-target flex h-[30px] w-[30px] flex-shrink-0 items-center justify-center rounded-lg border border-line-strong bg-card text-[17px] font-medium text-ink transition-colors active:bg-press" data-do="max+:{i}">+</button>
+</div>
+</div>
+<div class="flex flex-col rounded-[13px] border border-line bg-inset px-3 py-2.5">
+<div class="caption">Start weight ({unit}) · optional</div>
+<div aria-label="Starting weight in {unit}, optional" class="mt-auto flex items-center justify-between gap-1 pt-1.5" role="group"><button aria-label="Decrease starting weight" class="tap-target flex h-[30px] w-[30px] flex-shrink-0 items-center justify-center rounded-lg border border-line-strong bg-card text-[17px] font-medium text-ink transition-colors active:bg-press" data-do="load-:{i}">−</button><span aria-live="off" class="font-display text-xl font-extrabold tabular-nums text-ink">{weight}</span><button aria-label="Increase starting weight" class="tap-target flex h-[30px] w-[30px] flex-shrink-0 items-center justify-center rounded-lg border border-line-strong bg-card text-[17px] font-medium text-ink transition-colors active:bg-press" data-do="load+:{i}">+</button>
+</div>
+</div>
+<div class="flex flex-col rounded-[13px] border border-line bg-inset px-3 py-2.5">
+<div class="caption">Rest{inherit}</div>
+<div aria-label="Rest in minutes and seconds, default" class="mt-auto flex items-center justify-between gap-1 pt-1.5" role="group"><button aria-label="Decrease rest" class="tap-target flex h-[30px] w-[30px] flex-shrink-0 items-center justify-center rounded-lg border border-line-strong bg-card text-[17px] font-medium text-ink transition-colors active:bg-press" data-do="rest-:{i}">−</button><span aria-live="off" class="font-display text-lg font-extrabold tabular-nums text-ink-2">{rest}</span><button aria-label="Increase rest" class="tap-target flex h-[30px] w-[30px] flex-shrink-0 items-center justify-center rounded-lg border border-line-strong bg-card text-[17px] font-medium text-ink transition-colors active:bg-press" data-do="rest+:{i}">+</button>
+</div>
+</div>
+</div>
+<div class="mt-2.5"><label class="caption mb-1.5 block" for="note{i}-note-0">Coach note</label><textarea class="field min-h-[54px] resize-none overflow-hidden py-2 leading-snug" id="note{i}-note-0" name="note{i}" placeholder="How to run this lift - e.g. deep stretch at the bottom, ~2 RIR" rows="2">{note}</textarea>
+</div>
+</div>

@@ -1,0 +1,79 @@
+<main class="relative flex min-h-0 flex-1 flex-col overflow-hidden">
+<div class="mx-auto h-full w-full max-w-md overflow-y-auto px-4 pb-24 xl:hidden" style="padding-top: calc(env(safe-area-inset-top) + 18px);">
+<div class="flex items-center justify-between gap-3"><h1 class="min-w-0 font-display text-3xl font-black tracking-tight">{month}</h1>
+<div class="flex gap-2"><a aria-label="Previous month" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl border border-line bg-card text-lg text-ink-2 transition-colors hover:border-line-strong hover:text-ink active:bg-press" href="/plan?month={prev}">‹</a><a aria-label="Next month" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl border border-line bg-card text-lg text-ink-2 transition-colors hover:border-line-strong hover:text-ink active:bg-press" href="/plan?month={next}">›</a>
+</div>
+</div>
+<div class="mt-4 grid grid-cols-7 gap-1">
+<div class="text-center text-xs font-semibold text-ink-3">S</div>
+<div class="text-center text-xs font-semibold text-ink-3">M</div>
+<div class="text-center text-xs font-semibold text-ink-3">T</div>
+<div class="text-center text-xs font-semibold text-ink-3">W</div>
+<div class="text-center text-xs font-semibold text-ink-3">T</div>
+<div class="text-center text-xs font-semibold text-ink-3">F</div>
+<div class="text-center text-xs font-semibold text-ink-3">S</div>
+</div>
+<div class="mt-2 flex flex-col gap-1">{mcalendar}</div>
+<div class="mt-5 rounded-card border border-line bg-card p-4">
+<div class="flex items-center justify-between"><h2 class="section-title">This week</h2><span class="text-xs font-bold text-ink-2">{done}</span>
+</div>
+<div class="mt-3 flex items-end gap-1.5">{mbars}</div>
+<div class="mt-3.5 border-t border-line pt-3">
+<div class="flex flex-wrap items-center gap-x-3.5 gap-y-2"><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-accent-mark" style="height: 12px;"></span></span><span class="text-xs font-semibold text-ink-2">Done</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] hatch border border-dashed border-accent-line" style="height: 12px;"></span></span><span class="text-xs font-semibold text-ink-2">Moved</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-accent-soft border border-solid border-accent-line" style="height: 14px;"></span></span><span class="text-xs font-semibold text-ink-2">Today</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-chart-muted" style="height: 10px;"></span></span><span class="text-xs font-semibold text-ink-2">Planned</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-danger-soft border border-solid border-danger-line" style="height: 8px;"><svg aria-hidden="true" class="text-danger" height="6" viewBox="0 0 10 10" width="6"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></span></span><span class="text-xs font-semibold text-ink-2">Missed</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-chart-muted" style="height: 2px;"></span></span><span class="text-xs font-semibold text-ink-2">Rest</span></span>
+</div>
+<div class="mt-2 text-meta text-ink-3">Each bar tracks that day's routine, not the date.</div>
+</div>
+</div>
+<div class="rounded-card border border-accent-line bg-card-active mt-4 p-4">
+<div class="font-display text-[30px] font-black tracking-[-1px] text-accent-ink">{streak}</div>
+<div class="mt-0.5 text-[13px] text-ink-2">Current streak. Keep it alive.</div>
+</div>
+<div class="mt-5"><h2 class="section-title mb-2">Edit days</h2>
+<div class="flex flex-col gap-2">{medits}</div>
+</div>
+</div>
+<div class="hidden h-full xl:flex xl:flex-col">
+<div class="flex h-[78px] flex-shrink-0 items-center border-b border-line px-8"><h1 class="font-display text-2xl font-black tracking-tight">Schedule</h1>
+</div>
+<div class="flex min-h-0 flex-1">
+<div class="flex-1 overflow-y-auto p-6">
+<div class="mb-4 flex items-center justify-between"><h2 class="font-display text-[26px] font-black tracking-tight">{month}</h2>
+<div class="flex gap-2"><a aria-label="Previous month" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl border border-line bg-card text-lg text-ink-2 transition-colors hover:border-line-strong hover:text-ink active:bg-press" href="/plan?month={prev}">‹</a><a aria-label="Next month" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl border border-line bg-card text-lg text-ink-2 transition-colors hover:border-line-strong hover:text-ink active:bg-press" href="/plan?month={next}">›</a>
+</div>
+</div>
+<div class="mb-2.5 grid grid-cols-7 gap-2">
+<div class="label pl-1">SUN</div>
+<div class="label pl-1">MON</div>
+<div class="label pl-1">TUE</div>
+<div class="label pl-1">WED</div>
+<div class="label pl-1">THU</div>
+<div class="label pl-1">FRI</div>
+<div class="label pl-1">SAT</div>
+</div>
+<div class="flex flex-col gap-2">{dcalendar}</div>
+</div>
+<div class="flex w-[330px] flex-shrink-0 flex-col gap-4 overflow-y-auto border-l border-line bg-chrome p-6">
+<div class="rounded-card border border-line bg-card p-[18px]"><h2 class="section-title">Your split</h2>
+<div class="mt-3.5 flex flex-col gap-2.5">{dedits}<div class="flex items-center gap-2.5">
+<div class="h-3 w-3 rounded bg-chart-muted">
+</div><span class="font-display text-sm font-bold">Rest</span><span class="ml-auto text-xs text-ink-3">{rest}</span>
+</div>
+</div>
+</div>
+<div class="rounded-card border border-line bg-card p-[18px]">
+<div class="flex items-center justify-between"><h2 class="section-title">This week</h2><span class="text-[13px] font-bold text-ink-2">{done}</span>
+</div>
+<div class="mt-4 flex h-[70px] items-end gap-2">{dbars}</div>
+<div class="mt-3.5 border-t border-line pt-3">
+<div class="flex flex-wrap items-center gap-x-3.5 gap-y-2"><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-accent-mark" style="height: 12px;"></span></span><span class="text-xs font-semibold text-ink-2">Done</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] hatch border border-dashed border-accent-line" style="height: 12px;"></span></span><span class="text-xs font-semibold text-ink-2">Moved</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-accent-soft border border-solid border-accent-line" style="height: 14px;"></span></span><span class="text-xs font-semibold text-ink-2">Today</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-chart-muted" style="height: 10px;"></span></span><span class="text-xs font-semibold text-ink-2">Planned</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-danger-soft border border-solid border-danger-line" style="height: 8px;"><svg aria-hidden="true" class="text-danger" height="6" viewBox="0 0 10 10" width="6"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></span></span><span class="text-xs font-semibold text-ink-2">Missed</span></span><span class="inline-flex items-center gap-1.5"><span class="flex h-[14px] w-3 flex-none items-end"><span class="flex w-full items-center justify-center rounded-[2px] bg-chart-muted" style="height: 2px;"></span></span><span class="text-xs font-semibold text-ink-2">Rest</span></span>
+</div>
+<div class="mt-2 text-meta text-ink-3">Each bar tracks that day's routine, not the date.</div>
+</div>
+</div>
+<div class="rounded-card border border-accent-line bg-card-active p-[18px]">
+<div class="font-display text-[34px] font-black tracking-[-1px] text-accent-ink">{streak}</div>
+<div class="mt-0.5 text-[13px] text-ink-2">Current streak. Keep it alive.</div>
+</div>
+</div>
+</div>
+</div></main>

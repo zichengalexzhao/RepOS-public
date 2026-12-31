@@ -1,0 +1,50 @@
+#!/bin/bash
+# A synthetic-only cluster. No inherited PG host or URL.
+set -euo pipefail
+umask 077
+mode=${1:-serve}
+cd "$(dirname "$0")/.."
+port=3783
+binary=target/debug/review
+export REPOS_PORT=$port
+case "$mode" in
+  serve) dir="$PWD/.tools/review-data"; mkdir -p "$dir";;
+  test|api) dir=$(mktemp -d /tmp/repos-test.XXXXXXXX);;
+  *) echo "usage: ops/review [serve|test|api]" >&2; exit 2;;
+esac
+socket=$(mktemp -d /tmp/repos-db.XXXXXXXX)
+unset PGSERVICE PGHOSTADDR PGPASSWORD PGOPTIONS PGPORT PGHOST PGDATABASE PGUSER
+export REPOS_REVIEW_SOCKET="$socket"
+cleanup(){
+  if [[ -n "${pid:-}" ]]; then kill "$pid" 2>/dev/null || true; wait "$pid" 2>/dev/null || true; fi
+  if [[ ${started:-} == yes ]]; then pg_ctl -D "$dir/pg" -m fast stop >/dev/null; fi
+  rmdir "$socket"
+  if [[ $mode != serve ]]; then rm -rf -- "$dir"; fi
+}
+trap cleanup EXIT
+if [[ ! -f "$dir/pg/PG_VERSION" ]]; then
+  initdb -D "$dir/pg" -U demo -A trust --no-locale -E UTF8 >/dev/null
+fi
+pg_ctl -D "$dir/pg" -o "-h '' -k $socket" -l "$dir/postgres.log" start >/dev/null
+started=yes
+if [[ ! -f "$dir/initialized" ]]; then
+  createdb -h "$socket" -U demo repos_review
+  touch "$dir/initialized"
+fi
+"$binary" &
+pid=$!
+for n in {1..100}; do
+  kill -0 "$pid"
+  if curl -fs http://127.0.0.1:$port/health >/dev/null; then break; fi
+  sleep 0.1
+done
+sleep 0.15
+kill -0 "$pid"
+if [[ $mode == test ]]; then
+  node ops/review.cjs
+elif [[ $mode == api ]]; then
+  node ops/review-api.cjs
+else
+  echo "Open http://127.0.0.1:$port in your browser. Press Ctrl+C to stop."
+  wait "$pid"
+fi

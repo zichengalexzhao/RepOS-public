@@ -1,0 +1,13 @@
+<div class="mt-0.5 grid grid-cols-[64px_1fr_150px_150px_150px] items-center rounded-[11px] px-1.5 py-2.5 bg-accent-faint">
+<div class="flex h-[30px] w-[30px] items-center justify-center rounded-[9px] font-display text-meta font-extrabold border border-dashed border-accent-line text-accent-ink">{num}</div>
+<div class="text-sm tabular-nums text-ink-2">{last}</div>
+<div aria-label="Weight in {unit}" class="flex items-center justify-center gap-2" role="group"><button aria-label="Decrease weight" class="tap-target flex h-[34px] w-[34px] items-center justify-center rounded-[9px] border border-line-strong bg-inset text-xl font-medium text-ink transition-colors active:bg-press" data-do="minus:{i}">−</button>
+<div aria-live="off" class="min-w-[52px] text-center"><span class="font-display text-xl font-extrabold tabular-nums" data-bind="weight{i}">{weight}</span><span class="ml-0.5 text-label text-ink-2">{unit}</span>
+</div><button aria-label="Increase weight" class="tap-target flex h-[34px] w-[34px] items-center justify-center rounded-[9px] border border-line-strong bg-inset text-xl font-medium text-ink transition-colors active:bg-press" data-do="plus:{i}">+</button>
+</div>
+<div aria-label="Reps" class="flex items-center justify-center gap-2" role="group"><button aria-label="Decrease reps" class="tap-target flex h-[34px] w-[34px] items-center justify-center rounded-[9px] border border-line-strong bg-inset text-xl font-medium text-ink transition-colors active:bg-press" data-do="less:{i}">−</button>
+<div aria-live="off" class="min-w-[34px] text-center font-display text-xl font-extrabold tabular-nums" data-bind="reps{i}">{reps}</div><button aria-label="Increase reps" class="tap-target flex h-[34px] w-[34px] items-center justify-center rounded-[9px] border border-line-strong bg-inset text-xl font-medium text-ink transition-colors active:bg-press" data-do="more:{i}">+</button>
+</div>
+<div class="flex items-center justify-end"><button aria-label="Log set {num} of {lift}" class="btn-primary h-10 rounded-[11px] px-4 text-meta font-extrabold tracking-[0.04em]" data-once data-do="log:{i}"><svg aria-hidden="true" height="14" viewBox="0 0 24 24" width="14"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"></path></svg>LOG</button>
+</div>
+</div>

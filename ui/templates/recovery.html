@@ -1,0 +1,17 @@
+<main class="relative flex min-h-0 flex-1 flex-col overflow-hidden">
+<div class="mx-auto h-full w-full max-w-md overflow-y-auto px-4 pb-24 pt-[calc(env(safe-area-inset-top)_+_18px)] xl:flex xl:max-w-none xl:flex-col xl:overflow-hidden xl:px-0 xl:pb-0 xl:pt-0">
+<header class="xl:flex xl:h-[78px] xl:flex-shrink-0 xl:items-center xl:border-b xl:border-line xl:px-8">
+<div><a class="-my-3 mb-1 inline-flex min-h-11 items-center text-sm text-ink-2 hover:text-ink xl:hidden" href="/progress">‹ Progress</a><h1 class="mt-1 font-display text-3xl font-black tracking-tight xl:mt-0 xl:text-2xl">Sleep &amp; readiness</h1>
+</div></header>
+<div class="mt-4 xl:mt-0 xl:flex-1 xl:overflow-y-auto xl:p-6">
+{connection}
+<section aria-labelledby="recovery-history" class="mt-7">
+<div class="xl:flex xl:items-center xl:justify-between"><h2 class="section-title" id="recovery-history">History</h2>
+<div class="mt-2.5 flex items-center justify-between gap-3 xl:mt-0 xl:justify-end"><a aria-label="Previous month, {before}" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl border text-lg border-line bg-card text-ink-2 transition-colors hover:border-line-strong hover:text-ink active:bg-press" href="/recovery?month={prev}"><span aria-hidden="true">‹</span></a><p class="min-w-0 flex-1 text-center font-display text-2xl font-black tracking-tight xl:w-[230px] xl:flex-none">{month}</p><span aria-disabled="true" aria-label="Next month, {after}" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl border text-lg border-line text-ink-disabled" role="link"><span aria-hidden="true">›</span></span>
+</div>
+</div>
+<div class="mt-3 overflow-clip rounded-card border border-line bg-card px-3 pb-1 max-[359px]:px-2 xl:p-4"><table class="w-full tabular-nums"><caption class="sr-only">Daily readings for {month}, newest first</caption><thead><tr><th class="sticky top-0 z-[1] bg-card pt-3 text-left xl:pt-0 px-1 pb-2 align-bottom text-xs font-semibold leading-tight text-ink-3 first:pl-0 last:pr-0 xl:px-3" scope="col">Day</th><th class="sticky top-0 z-[1] bg-card pt-3 text-right xl:pt-0 px-1 pb-2 align-bottom text-xs font-semibold leading-tight text-ink-3 first:pl-0 last:pr-0 xl:px-3" scope="col">Readiness</th><th class="sticky top-0 z-[1] bg-card pt-3 text-right xl:pt-0 px-1 pb-2 align-bottom text-xs font-semibold leading-tight text-ink-3 first:pl-0 last:pr-0 xl:px-3" scope="col">Sleep score</th><th class="sticky top-0 z-[1] bg-card pt-3 text-right xl:pt-0 px-1 pb-2 align-bottom text-xs font-semibold leading-tight text-ink-3 first:pl-0 last:pr-0 xl:px-3" scope="col">Sleep</th><th class="sticky top-0 z-[1] bg-card pt-3 text-right xl:pt-0 px-1 pb-2 align-bottom text-xs font-semibold leading-tight text-ink-3 first:pl-0 last:pr-0 xl:px-3" scope="col">HRV<span class="font-normal"> ms</span></th><th class="sticky top-0 z-[1] bg-card pt-3 text-right xl:pt-0 px-1 pb-2 align-bottom text-xs font-semibold leading-tight text-ink-3 first:pl-0 last:pr-0 xl:px-3" scope="col">Resting HR<span class="font-normal"> bpm</span></th><th class="sticky top-0 z-[1] bg-card pt-3 text-right xl:pt-0 px-1 pb-2 align-bottom text-xs font-semibold leading-tight text-ink-3 first:pl-0 last:pr-0 xl:px-3 max-[374px]:hidden" scope="col">Steps</th></tr></thead><tbody>{rows}</tbody></table>
+</div>
+</section>
+</div>
+</div></main>

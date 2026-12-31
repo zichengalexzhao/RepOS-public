@@ -1,0 +1,53 @@
+<main class="relative flex min-h-0 flex-1 flex-col overflow-hidden">
+<div class="mx-auto h-full w-full max-w-lg overflow-y-auto px-5" style="padding-top: calc(env(safe-area-inset-top) + 24px);"><h1 class="font-display text-3xl font-black tracking-tight">Settings</h1>
+<div class="mt-7"><h2 class="section-title">Units</h2>
+<div class="mt-2.5">
+<div aria-label="Units" class="inline-flex rounded-xl border border-line-strong bg-inset p-1" role="group"><button aria-pressed="{b0}" class="chip tap-target h-9 rounded-lg border-0 px-6 font-display text-sm disabled:cursor-wait" data-do="lb">lb</button><button aria-pressed="{b1}" class="chip tap-target h-9 rounded-lg border-0 px-6 font-display text-sm disabled:cursor-wait" data-do="kg">kg</button>
+</div>
+</div><p class="mt-2.5 text-xs text-ink-3">Switch any time. Your history converts automatically.</p>
+</div>
+<div class="mt-7"><h2 class="section-title">Appearance</h2>
+<div class="mt-2.5">
+<div aria-label="Appearance" class="inline-flex rounded-xl border border-line-strong bg-inset p-1" role="group"><button aria-busy="false" aria-pressed="{b2}" class="chip tap-target h-9 rounded-lg border-0 px-5 font-display text-sm" data-do="dark" type="button">Dark</button><button aria-busy="false" aria-pressed="{b3}" class="chip tap-target h-9 rounded-lg border-0 px-5 font-display text-sm" data-do="light" type="button">Light</button><button aria-busy="false" aria-pressed="{b4}" class="chip tap-target h-9 rounded-lg border-0 px-5 font-display text-sm" data-do="system" type="button">System</button>
+</div>
+</div><p class="mt-2.5 text-xs text-ink-3">Light reads better in a bright gym. System follows your phone. Saved on this device.</p>
+</div>
+<div class="mt-7"><h2 class="section-title">Connections</h2>
+<div class="mt-2.5 flex flex-col gap-2"><a class="flex items-center gap-3.5 rounded-[15px] border border-line bg-card px-4 py-3.5 transition-colors hover:border-line-strong active:bg-press" href="/recovery">
+<div class="min-w-0 flex-1">
+<div class="font-display text-[15px] font-bold text-ink">Sleep &amp; readiness</div><p class="mt-0.5 text-xs text-ink-3">Oura recovery next to your training.</p>
+</div><span aria-hidden="true" class="text-xl text-ink-3">›</span></a><a class="flex items-center gap-3.5 rounded-[15px] border border-line bg-card px-4 py-3.5 transition-colors hover:border-line-strong active:bg-press" href="/settings/trainer">
+<div class="min-w-0 flex-1">
+<div class="font-display text-[15px] font-bold text-ink">Connected AI apps</div><p class="mt-0.5 text-xs text-ink-3">Let an AI app you use read your training and suggest changes.</p>
+</div><span aria-hidden="true" class="text-xl text-ink-3">›</span></a>
+</div>
+</div>
+<div class="mt-8"><h2 class="section-title">Coach (AI)</h2>
+<div class="mt-2.5">
+<div class="space-y-3">
+<div class="rounded-xl border border-line bg-card px-4 py-3.5"><p class="text-[13px] leading-relaxed text-ink-2">Local demo coach. Ask for a session summary or a shorter workout. Replies use fixed rules.</p><ul class="mt-2.5 space-y-1.5 text-meta text-ink-2"><li><span class="font-bold text-ink">What is sent:</span> <!---->Nothing leaves this Mac. Only use synthetic data.</li><li><span class="font-bold text-ink">To whom:</span> <!---->No external AI provider is connected.</li><li><span class="font-bold text-ink">What it can do:</span> <!---->only suggest. Nothing in your workout changes until you tap Apply.</li><li><span class="font-bold text-ink">Turning it off</span> stops any further sending.</li></ul>
+<div class="mt-3.5 flex items-center justify-between gap-4 border-t border-line pt-3.5">
+<div class="min-w-0">
+<div class="font-display text-[15px] font-bold text-ink" id="_r_0_">AI coach</div>
+<div class="mt-0.5 text-xs text-ink-3" id="_r_1_">{status}</div>
+</div><button aria-checked="{b5}" aria-describedby="_r_1_" aria-labelledby="_r_0_" class="{switch5}" data-do="coach-toggle" role="switch" type="button"><span aria-hidden="true" class="{knob5}"></span></button>
+</div>
+<div class="mt-3 flex items-center justify-between gap-4 border-t border-line pt-3">
+<div class="min-w-0">
+<div class="font-display text-[15px] font-bold text-ink-3" id="_r_2_">Share recovery readings with the coach</div>
+<div class="mt-0.5 text-xs text-ink-3" id="_r_3_">Only applies while the coach is on.</div>
+</div><button aria-checked="{b6}" aria-describedby="_r_3_" aria-labelledby="_r_2_" class="{switch6}" data-do="share" role="switch" type="button"><span aria-hidden="true" class="{knob6}"></span></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 pb-8"><h2 class="section-title">Account</h2>
+<div class="mt-2.5 flex items-center gap-3 rounded-[15px] border border-line bg-card px-4 py-3.5"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-raised font-display text-sm font-extrabold text-ink-2 ring-1 ring-line-strong">{initial}</span>
+<div class="min-w-0">
+<div class="label">Signed in as</div>
+<div class="truncate font-display text-base font-extrabold text-ink">{name}</div>
+</div>
+</div><form class="mt-3"><button class="btn-secondary" data-do="logout">Sign out</button></form><p class="mt-2.5 text-xs text-ink-3">Sign out of this tab’s synthetic preview.</p>
+</div>
+</div></main>

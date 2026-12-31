@@ -1,0 +1,41 @@
+<main class="relative flex min-h-0 flex-1 flex-col overflow-hidden">
+<div class="mx-auto h-full w-full max-w-md overflow-y-auto px-4 pb-24 pt-[calc(env(safe-area-inset-top)_+_18px)] xl:flex xl:max-w-none xl:flex-col xl:overflow-hidden xl:px-0 xl:pb-0 xl:pt-0">
+<header class="flex items-center justify-between gap-3 xl:h-[78px] xl:flex-shrink-0 xl:border-b xl:border-line xl:px-8"><h1 class="min-w-0 font-display text-3xl font-black tracking-tight xl:text-2xl">Your plan</h1><a class="btn-secondary tap-target h-8 flex-shrink-0 rounded-full px-3 text-xs" href="/coach/setup">Edit profile</a></header>
+<div class="mt-4 xl:mt-0 xl:flex-1 xl:overflow-y-auto xl:p-6">
+<div class="xl:max-w-3xl"><h2 class="section-title">{title}</h2><p class="mt-2 text-[13px] leading-relaxed text-ink-2">Built for <!---->{name}<!----> from your goal, your current status, and the equipment in your gym.</p>
+<div class="mt-5 grid grid-cols-2 gap-2.5 xl:grid-cols-4">
+<div class="rounded-[15px] border border-line bg-card px-3.5 py-3">
+<div class="label">Goal</div>
+<div class="mt-1 font-display text-[15px] font-extrabold leading-tight">{goal}</div>
+</div>
+<div class="rounded-[15px] border border-line bg-card px-3.5 py-3">
+<div class="label">Level</div>
+<div class="mt-1 font-display text-[15px] font-extrabold leading-tight">{level}</div>
+</div>
+<div class="rounded-[15px] border border-line bg-card px-3.5 py-3">
+<div class="label">Days / wk</div>
+<div class="mt-1 font-display text-[15px] font-extrabold leading-tight">{days}</div>
+</div>
+<div class="rounded-[15px] border border-line bg-card px-3.5 py-3">
+<div class="label">Session</div>
+<div class="mt-1 font-display text-[15px] font-extrabold leading-tight">{minutes} min</div>
+</div>
+</div>
+<div class="mt-4 rounded-card border border-line bg-card p-4">
+<div class="flex items-center justify-between gap-3"><h2 class="caption min-w-0">Programmed with your equipment</h2><a class="btn-secondary tap-target h-8 flex-shrink-0 rounded-full px-3 text-xs" href="/coach/equipment">Edit</a>
+</div>
+<div class="mt-3 flex flex-wrap gap-2">{gear}</div>
+</div>
+<div class="mt-4">
+<div class="rounded-card border border-line bg-card p-4">
+<div class="flex flex-col gap-1.5"><h2 class="section-title">Make this your plan</h2><p class="text-[13px] leading-snug text-ink-2">Load this week into Train so you can start logging it. It becomes your active plan - your history stays yours.</p>
+</div><form class="mt-3"><button class="btn-primary w-full sm:w-auto" data-do="activate" type="submit">Make this my plan</button></form>
+</div>
+</div><h2 class="section-title mb-2 mt-7">Coach check-in</h2>
+<div class="flex flex-col gap-2.5">{checkin}</div><h2 class="section-title mb-2 mt-7">Your week</h2>
+<div class="flex flex-col gap-3">{week}</div><h2 class="section-title mb-2 mt-7">Why this plan</h2>
+<div class="rounded-card border border-line bg-card p-4"><ul class="flex flex-col gap-2.5"><li class="flex gap-2.5 text-[13px] leading-snug text-ink-2"><span class="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-ink-3"></span><span>Chose a {split} split for {days} day(s)/week; up to {n} exercises per {minutes}-min session.</span></li></ul>
+</div>
+</div>
+</div>
+</div></main>

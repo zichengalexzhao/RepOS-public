@@ -1,0 +1,652 @@
+[
+  {
+    "name": "Dumbbell Bench Press",
+    "muscleGroup": "chest",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Incline Dumbbell Press",
+    "muscleGroup": "chest",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Barbell Bench Press",
+    "muscleGroup": "chest",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Smith Machine Bench Press",
+    "muscleGroup": "chest",
+    "equipment": "machine"
+  },
+  {
+    "name": "Push-Up",
+    "muscleGroup": "chest",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Cable Crossover Fly",
+    "muscleGroup": "chest",
+    "equipment": "cable"
+  },
+  {
+    "name": "Dumbbell Fly",
+    "muscleGroup": "chest",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Seated Cable Row",
+    "muscleGroup": "back",
+    "equipment": "cable"
+  },
+  {
+    "name": "Chest-Supported Dumbbell Row",
+    "muscleGroup": "back",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "One-Arm Dumbbell Row",
+    "muscleGroup": "back",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Barbell Row",
+    "muscleGroup": "back",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Lat Pulldown",
+    "muscleGroup": "back",
+    "equipment": "machine"
+  },
+  {
+    "name": "Pull-Up",
+    "muscleGroup": "back",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Kneeling Cable Lat Pulldown",
+    "muscleGroup": "back",
+    "equipment": "cable"
+  },
+  {
+    "name": "Machine Shoulder Press",
+    "muscleGroup": "shoulders",
+    "equipment": "machine"
+  },
+  {
+    "name": "Seated Dumbbell Shoulder Press",
+    "muscleGroup": "shoulders",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Smith Machine Overhead Press",
+    "muscleGroup": "shoulders",
+    "equipment": "machine"
+  },
+  {
+    "name": "Dumbbell Lateral Raise",
+    "muscleGroup": "shoulders",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Cable Lateral Raise",
+    "muscleGroup": "shoulders",
+    "equipment": "cable"
+  },
+  {
+    "name": "Cable Face Pull",
+    "muscleGroup": "shoulders",
+    "equipment": "cable"
+  },
+  {
+    "name": "Reverse Dumbbell Fly",
+    "muscleGroup": "shoulders",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Dumbbell Biceps Curl",
+    "muscleGroup": "arms",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Hammer Curl",
+    "muscleGroup": "arms",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Cable Biceps Curl",
+    "muscleGroup": "arms",
+    "equipment": "cable"
+  },
+  {
+    "name": "Triceps Pushdown",
+    "muscleGroup": "arms",
+    "equipment": "cable"
+  },
+  {
+    "name": "Overhead Cable Triceps Extension",
+    "muscleGroup": "arms",
+    "equipment": "cable"
+  },
+  {
+    "name": "Dumbbell Overhead Triceps Extension",
+    "muscleGroup": "arms",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Barbell Back Squat",
+    "muscleGroup": "legs",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Smith Machine Squat",
+    "muscleGroup": "legs",
+    "equipment": "machine"
+  },
+  {
+    "name": "Leg Press",
+    "muscleGroup": "legs",
+    "equipment": "machine"
+  },
+  {
+    "name": "Goblet Squat",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Bulgarian Split Squat",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Dumbbell Romanian Deadlift",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Smith Machine Romanian Deadlift",
+    "muscleGroup": "legs",
+    "equipment": "machine"
+  },
+  {
+    "name": "Barbell Romanian Deadlift",
+    "muscleGroup": "legs",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Leg Curl",
+    "muscleGroup": "legs",
+    "equipment": "machine"
+  },
+  {
+    "name": "Leg Extension",
+    "muscleGroup": "legs",
+    "equipment": "machine"
+  },
+  {
+    "name": "Standing Dumbbell Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Smith Machine Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "machine"
+  },
+  {
+    "name": "Cable Crunch",
+    "muscleGroup": "core",
+    "equipment": "cable"
+  },
+  {
+    "name": "Hanging Leg Raise",
+    "muscleGroup": "core",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Plank",
+    "muscleGroup": "core",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Cable Chest Press",
+    "muscleGroup": "chest",
+    "equipment": "cable"
+  },
+  {
+    "name": "Barbell Floor Press",
+    "muscleGroup": "chest",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Dumbbell Floor Press",
+    "muscleGroup": "chest",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Kettlebell Floor Press",
+    "muscleGroup": "chest",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Decline Push-Up",
+    "muscleGroup": "chest",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Incline Push-Up",
+    "muscleGroup": "chest",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Resistance Band Chest Press",
+    "muscleGroup": "chest",
+    "equipment": "other"
+  },
+  {
+    "name": "Incline Dumbbell Fly",
+    "muscleGroup": "chest",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Floor Dumbbell Fly",
+    "muscleGroup": "chest",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Kettlebell Fly",
+    "muscleGroup": "chest",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Standing Resistance Band Fly",
+    "muscleGroup": "chest",
+    "equipment": "other"
+  },
+  {
+    "name": "Sliding Floor Fly (Gliding Disc Fly)",
+    "muscleGroup": "chest",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Landmine / T-Bar Row",
+    "muscleGroup": "back",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Smith Machine Bent-Over Row",
+    "muscleGroup": "back",
+    "equipment": "machine"
+  },
+  {
+    "name": "Kettlebell Bent-Over Row",
+    "muscleGroup": "back",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Band Bent-Over Row",
+    "muscleGroup": "back",
+    "equipment": "other"
+  },
+  {
+    "name": "Inverted Row (Bodyweight Row)",
+    "muscleGroup": "back",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Under-Table Bodyweight Row",
+    "muscleGroup": "back",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Weighted Pull-Up",
+    "muscleGroup": "back",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Band-Assisted Pull-Up",
+    "muscleGroup": "back",
+    "equipment": "other"
+  },
+  {
+    "name": "Banded Lat Pulldown",
+    "muscleGroup": "back",
+    "equipment": "other"
+  },
+  {
+    "name": "Barbell Overhead Press",
+    "muscleGroup": "shoulders",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Standing Dumbbell Overhead Press",
+    "muscleGroup": "shoulders",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Kettlebell Overhead Press",
+    "muscleGroup": "shoulders",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Half-Kneeling Cable Overhead Press",
+    "muscleGroup": "shoulders",
+    "equipment": "cable"
+  },
+  {
+    "name": "Wall Handstand Push-Up",
+    "muscleGroup": "shoulders",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Pike Push-Up",
+    "muscleGroup": "shoulders",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Kettlebell Lateral Raise",
+    "muscleGroup": "shoulders",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Landmine Lateral Raise",
+    "muscleGroup": "shoulders",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Band Lateral Raise",
+    "muscleGroup": "shoulders",
+    "equipment": "other"
+  },
+  {
+    "name": "Self-Resisted Lateral Raise",
+    "muscleGroup": "shoulders",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Cross-Body Cable Reverse Fly",
+    "muscleGroup": "shoulders",
+    "equipment": "cable"
+  },
+  {
+    "name": "Chest-Supported Reverse Dumbbell Fly",
+    "muscleGroup": "shoulders",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Kettlebell Reverse Fly",
+    "muscleGroup": "shoulders",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Band Pull-Apart",
+    "muscleGroup": "shoulders",
+    "equipment": "other"
+  },
+  {
+    "name": "Prone Reverse Fly",
+    "muscleGroup": "shoulders",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Barbell Curl",
+    "muscleGroup": "arms",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Incline Dumbbell Curl",
+    "muscleGroup": "arms",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Kettlebell Curl",
+    "muscleGroup": "arms",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Resistance Band Curl",
+    "muscleGroup": "arms",
+    "equipment": "other"
+  },
+  {
+    "name": "Self-Resisted Biceps Curl",
+    "muscleGroup": "arms",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Barbell Lying Triceps Extension (Skull Crusher)",
+    "muscleGroup": "arms",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Dumbbell Lying Triceps Extension",
+    "muscleGroup": "arms",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Kettlebell Overhead Triceps Extension",
+    "muscleGroup": "arms",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Band Triceps Pushdown",
+    "muscleGroup": "arms",
+    "equipment": "other"
+  },
+  {
+    "name": "Bodyweight Triceps Extension (Bar/Table)",
+    "muscleGroup": "arms",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Barbell Front Squat",
+    "muscleGroup": "legs",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Barbell Landmine Squat",
+    "muscleGroup": "legs",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Cable Belt Squat",
+    "muscleGroup": "legs",
+    "equipment": "cable"
+  },
+  {
+    "name": "Double Kettlebell Front Squat",
+    "muscleGroup": "legs",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Dumbbell Squat",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Kettlebell Goblet Squat",
+    "muscleGroup": "legs",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Dumbbell Step-Up",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Pistol Squat",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Bulgarian Split Squat (Bodyweight)",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Banded Squat",
+    "muscleGroup": "legs",
+    "equipment": "other"
+  },
+  {
+    "name": "Bodyweight Squat",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Barbell Conventional Deadlift",
+    "muscleGroup": "legs",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Kettlebell Romanian Deadlift",
+    "muscleGroup": "legs",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Single-Leg Dumbbell Romanian Deadlift",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Cable Pull-Through",
+    "muscleGroup": "legs",
+    "equipment": "cable"
+  },
+  {
+    "name": "Banded Good Morning",
+    "muscleGroup": "legs",
+    "equipment": "other"
+  },
+  {
+    "name": "Bodyweight Single-Leg Romanian Deadlift",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Cable Leg Extension (ankle strap, seated)",
+    "muscleGroup": "legs",
+    "equipment": "cable"
+  },
+  {
+    "name": "Seated Dumbbell Leg Extension",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Weighted Sissy Squat",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Reverse Nordic Curl",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Bodyweight Sissy Squat",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Standing Single-Leg Cable Leg Curl",
+    "muscleGroup": "legs",
+    "equipment": "cable"
+  },
+  {
+    "name": "Dumbbell Lying Leg Curl",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Banded Leg Curl",
+    "muscleGroup": "legs",
+    "equipment": "other"
+  },
+  {
+    "name": "Nordic Ham Curl",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Stability-Ball / Slider Leg Curl",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Leg Press Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "machine"
+  },
+  {
+    "name": "Barbell Standing Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Seated Dumbbell Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Kettlebell Standing Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Standing Cable Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "cable"
+  },
+  {
+    "name": "Banded Standing Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "other"
+  },
+  {
+    "name": "Single-Leg Standing Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Standing Calf Raise",
+    "muscleGroup": "legs",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Weighted Decline Sit-Up",
+    "muscleGroup": "core",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Weighted Hanging Leg Raise",
+    "muscleGroup": "core",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Dumbbell Weighted Crunch",
+    "muscleGroup": "core",
+    "equipment": "dumbbell"
+  },
+  {
+    "name": "Kettlebell Weighted Sit-Up",
+    "muscleGroup": "core",
+    "equipment": "kettlebell"
+  },
+  {
+    "name": "Barbell Rollout",
+    "muscleGroup": "core",
+    "equipment": "barbell"
+  },
+  {
+    "name": "Lying Leg Raise",
+    "muscleGroup": "core",
+    "equipment": "bodyweight"
+  },
+  {
+    "name": "Crunch",
+    "muscleGroup": "core",
+    "equipment": "bodyweight"
+  }
+]

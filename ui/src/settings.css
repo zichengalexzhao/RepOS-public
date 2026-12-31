@@ -1,0 +1,33 @@
+.ai-page,.preferences{width:100%;margin-inline:auto;overflow-y:auto;height:100%;padding:calc(env(safe-area-inset-top) + 24px) 20px 48px;max-width:540px}
+.ai-grid{display:grid;gap:12px;margin:24px 0 16px}
+.ai-option{border-radius:18px;background:var(--card);border:1px solid var(--line);padding:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ai-label{display:flex;align-items:center;gap:10px}
+.ai-option button{font-size:14px;min-height:44px;padding-inline:14px;white-space:nowrap}
+.ai-option form{width:100%}
+.ai-option form button{width:100%}
+@media(max-width:370px){.ai-grid .ai-option button{width:100%}}
+.ai-option.connected{border-color:var(--accent-line)}
+.ai-avatar{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:15px;color:#151611}
+.ai-page .key-panel{max-width:560px}
+.key-panel .field{width:100%;min-width:0;font-size:16px}
+.key-panel select{appearance:auto;padding-inline:12px}
+.key-panel:not(:has(option[value="other"]:checked)) .custom-model{display:none}
+.ai-actions{display:flex;gap:10px;flex-wrap:wrap}
+.ai-label{min-width:0;overflow-wrap:anywhere}
+.ai-avatar{flex:none}
+@media(min-width:820px){
+  .preferences,.ai-page{max-width:none;padding:36px clamp(28px,4vw,72px) 60px}
+  .preferences{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto 1fr;gap:24px 32px;align-items:start}
+  .preferences>h1{grid-column:1/-1}
+  .preferences>div{margin:0}
+  .preferences>.pref-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;height:100%}
+  .preferences>.pref-coach{grid-column:2;grid-row:3/5}
+  .preferences>.pref-account{grid-column:1}
+  .ai-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .ai-option{padding:24px;gap:22px}
+  .ai-option form{width:auto}
+  .ai-avatar{height:40px;width:40px;border-radius:13px;font-size:18px}
+}
+@media(min-width:1560px){
+  .preferences,.ai-page{padding-inline:max(60px, (100% - 1320px)/2)}
+}

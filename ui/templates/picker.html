@@ -1,0 +1,19 @@
+<div class="fixed inset-0 z-40 flex flex-col">
+<div class="flex-1 bg-overlay" data-do="close">
+</div>
+<div class="mx-auto flex h-[82%] w-full max-w-md flex-col overflow-hidden rounded-t-sheet border-t border-line bg-raised shadow-raised">
+<div class="flex-shrink-0 px-[18px] pb-2.5 pt-3.5">
+<div class="mx-auto mb-3.5 h-1 w-[38px] rounded-full bg-line-strong">
+</div>
+<div class="flex items-center gap-2.5"><span class="font-display text-xl font-black tracking-[-0.5px]">{title}</span><button aria-label="Close" class="tap-target ml-auto flex h-[34px] w-[34px] items-center justify-center rounded-[10px] border border-line-strong text-ink-2 transition-colors hover:text-ink active:bg-press" data-do="close"><svg aria-hidden="true" height="13" viewBox="0 0 14 14" width="13"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button>
+</div>
+<div class="mt-3.5 flex h-[46px] items-center gap-2.5 rounded-[13px] border border-line-strong bg-inset px-3.5 focus-within:border-accent-line"><svg aria-hidden="true" class="flex-shrink-0 text-ink-3" fill="none" height="16" viewBox="0 0 24 24" width="16"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"></circle><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg><input aria-label="Search exercises" class="flex-1 bg-transparent text-base text-ink outline-none placeholder:text-ink-3 focus-visible:shadow-none md:text-[15px]" data-search="" name="search" placeholder="Search exercises…" value="{search}"/>
+</div>
+<div class="-mb-[3px] mt-[3px] flex gap-1.5 overflow-x-auto py-[5px]"><button aria-pressed="{muscle0}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="muscle:0">All</button><button aria-pressed="{muscle1}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="muscle:1">Chest</button><button aria-pressed="{muscle2}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="muscle:2">Back</button><button aria-pressed="{muscle3}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="muscle:3">Shoulders</button><button aria-pressed="{muscle4}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="muscle:4">Legs</button><button aria-pressed="{muscle5}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="muscle:5">Arms</button><button aria-pressed="{muscle6}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="muscle:6">Core</button><button aria-pressed="{muscle7}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="muscle:7">Cardio</button><button aria-pressed="{muscle8}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="muscle:8">Full body</button>
+</div>
+<div class="-mb-[3px] mt-[3px] flex gap-1.5 overflow-x-auto py-[5px]"><button aria-pressed="{gear0}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="gear:0">All</button><button aria-pressed="{gear1}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="gear:1">Machine</button><button aria-pressed="{gear2}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="gear:2">Dumbbell</button><button aria-pressed="{gear3}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="gear:3">Barbell</button><button aria-pressed="{gear4}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="gear:4">Cable</button><button aria-pressed="{gear5}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="gear:5">Bodyweight</button><button aria-pressed="{gear6}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="gear:6">Kettlebell</button><button aria-pressed="{gear7}" class="chip tap-target focus-ring-inset flex-shrink-0" data-do="gear:7">Other</button>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto px-[18px] pb-[env(safe-area-inset-bottom)] pt-1.5">{choices}</div>
+</div>
+</div>

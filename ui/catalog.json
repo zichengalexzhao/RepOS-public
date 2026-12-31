@@ -1,0 +1,3607 @@
+{
+  "library": [
+    {
+      "name": "Dumbbell Bench Press",
+      "muscleGroup": "chest",
+      "equipment": "dumbbell",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Smith Machine Bench Press",
+        "Push-Up"
+      ],
+      "rationale": "Free-weight horizontal press; long ROM and no fixed bar path."
+    },
+    {
+      "name": "Incline Dumbbell Press",
+      "muscleGroup": "chest",
+      "equipment": "dumbbell",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Dumbbell Bench Press"
+      ],
+      "rationale": "Upper-chest biased press for a second horizontal-push slot."
+    },
+    {
+      "name": "Barbell Bench Press",
+      "muscleGroup": "chest",
+      "equipment": "barbell",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "barbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Dumbbell Bench Press"
+      ],
+      "rationale": "Heaviest loadable horizontal press when a barbell is available."
+    },
+    {
+      "name": "Smith Machine Bench Press",
+      "muscleGroup": "chest",
+      "equipment": "machine",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "smith",
+        "bench"
+      ],
+      "substitutions": [
+        "Dumbbell Bench Press"
+      ],
+      "rationale": "Fixed-path press that lets you push closer to failure solo."
+    },
+    {
+      "name": "Push-Up",
+      "muscleGroup": "chest",
+      "equipment": "bodyweight",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "bodyweight"
+      ],
+      "rationale": "Equipment-free horizontal push; the universal fallback."
+    },
+    {
+      "name": "Cable Crossover Fly",
+      "muscleGroup": "chest",
+      "equipment": "cable",
+      "pattern": "chest-iso",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Dumbbell Fly"
+      ],
+      "rationale": "Constant-tension chest isolation to finish the push volume."
+    },
+    {
+      "name": "Dumbbell Fly",
+      "muscleGroup": "chest",
+      "equipment": "dumbbell",
+      "pattern": "chest-iso",
+      "role": "isolation",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Cable Crossover Fly"
+      ],
+      "rationale": "Stretch-biased chest isolation when cables are unavailable."
+    },
+    {
+      "name": "Seated Cable Row",
+      "muscleGroup": "back",
+      "equipment": "cable",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Chest-Supported Dumbbell Row",
+        "One-Arm Dumbbell Row"
+      ],
+      "rationale": "Mid-back rowing with smooth resistance and easy load steps."
+    },
+    {
+      "name": "Chest-Supported Dumbbell Row",
+      "muscleGroup": "back",
+      "equipment": "dumbbell",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Seated Cable Row",
+        "One-Arm Dumbbell Row"
+      ],
+      "rationale": "Rowing with the lower back supported; strict lat/mid-back work."
+    },
+    {
+      "name": "One-Arm Dumbbell Row",
+      "muscleGroup": "back",
+      "equipment": "dumbbell",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "dumbbell"
+      ],
+      "isUnilateral": true,
+      "substitutions": [
+        "Chest-Supported Dumbbell Row"
+      ],
+      "rationale": "Unilateral row needing only a dumbbell; big ROM."
+    },
+    {
+      "name": "Barbell Row",
+      "muscleGroup": "back",
+      "equipment": "barbell",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "barbell"
+      ],
+      "substitutions": [
+        "Seated Cable Row"
+      ],
+      "rationale": "Heavy bilateral row when a barbell is available."
+    },
+    {
+      "name": "Lat Pulldown",
+      "muscleGroup": "back",
+      "equipment": "machine",
+      "pattern": "vertical-pull",
+      "role": "compound",
+      "requires": [
+        "pulldown"
+      ],
+      "substitutions": [
+        "Kneeling Cable Lat Pulldown",
+        "Pull-Up"
+      ],
+      "rationale": "Dedicated vertical pull for lat width."
+    },
+    {
+      "name": "Pull-Up",
+      "muscleGroup": "back",
+      "equipment": "bodyweight",
+      "pattern": "vertical-pull",
+      "role": "compound",
+      "requires": [
+        "pullup-bar"
+      ],
+      "substitutions": [
+        "Lat Pulldown",
+        "Kneeling Cable Lat Pulldown"
+      ],
+      "rationale": "Bodyweight vertical pull; scales with added load over time."
+    },
+    {
+      "name": "Kneeling Cable Lat Pulldown",
+      "muscleGroup": "back",
+      "equipment": "cable",
+      "pattern": "vertical-pull",
+      "role": "compound",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Lat Pulldown",
+        "Pull-Up"
+      ],
+      "rationale": "Cable-crossover vertical pull when there is no pulldown station."
+    },
+    {
+      "name": "Machine Shoulder Press",
+      "muscleGroup": "shoulders",
+      "equipment": "machine",
+      "pattern": "vertical-push",
+      "role": "compound",
+      "requires": [
+        "shoulder-press-machine"
+      ],
+      "substitutions": [
+        "Seated Dumbbell Shoulder Press"
+      ],
+      "rationale": "Stable overhead press; easy to push near failure solo."
+    },
+    {
+      "name": "Seated Dumbbell Shoulder Press",
+      "muscleGroup": "shoulders",
+      "equipment": "dumbbell",
+      "pattern": "vertical-push",
+      "role": "compound",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Machine Shoulder Press"
+      ],
+      "rationale": "Free-weight overhead press with independent arms."
+    },
+    {
+      "name": "Smith Machine Overhead Press",
+      "muscleGroup": "shoulders",
+      "equipment": "machine",
+      "pattern": "vertical-push",
+      "role": "compound",
+      "requires": [
+        "smith"
+      ],
+      "substitutions": [
+        "Seated Dumbbell Shoulder Press"
+      ],
+      "rationale": "Fixed-path overhead press when there is no shoulder machine."
+    },
+    {
+      "name": "Dumbbell Lateral Raise",
+      "muscleGroup": "shoulders",
+      "equipment": "dumbbell",
+      "pattern": "side-delt",
+      "role": "isolation",
+      "requires": [
+        "dumbbell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Lateral Raise"
+      ],
+      "rationale": "Side-delt width; the highest-ROI shoulder isolation."
+    },
+    {
+      "name": "Cable Lateral Raise",
+      "muscleGroup": "shoulders",
+      "equipment": "cable",
+      "pattern": "side-delt",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Dumbbell Lateral Raise"
+      ],
+      "rationale": "Constant-tension side-delt work through the full raise."
+    },
+    {
+      "name": "Cable Face Pull",
+      "muscleGroup": "shoulders",
+      "equipment": "cable",
+      "pattern": "rear-delt",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Reverse Dumbbell Fly"
+      ],
+      "rationale": "Rear delts + external rotation for shoulder health."
+    },
+    {
+      "name": "Reverse Dumbbell Fly",
+      "muscleGroup": "shoulders",
+      "equipment": "dumbbell",
+      "pattern": "rear-delt",
+      "role": "isolation",
+      "requires": [
+        "dumbbell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Face Pull"
+      ],
+      "rationale": "Rear-delt isolation needing only dumbbells."
+    },
+    {
+      "name": "Dumbbell Biceps Curl",
+      "muscleGroup": "arms",
+      "equipment": "dumbbell",
+      "pattern": "biceps",
+      "role": "isolation",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Cable Biceps Curl",
+        "Hammer Curl"
+      ],
+      "rationale": "Straightforward biceps isolation."
+    },
+    {
+      "name": "Hammer Curl",
+      "muscleGroup": "arms",
+      "equipment": "dumbbell",
+      "pattern": "biceps",
+      "role": "isolation",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Dumbbell Biceps Curl"
+      ],
+      "rationale": "Brachialis/forearm bias for a second biceps slot."
+    },
+    {
+      "name": "Cable Biceps Curl",
+      "muscleGroup": "arms",
+      "equipment": "cable",
+      "pattern": "biceps",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Dumbbell Biceps Curl"
+      ],
+      "rationale": "Constant-tension curl variation."
+    },
+    {
+      "name": "Triceps Pushdown",
+      "muscleGroup": "arms",
+      "equipment": "cable",
+      "pattern": "triceps",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Dumbbell Overhead Triceps Extension"
+      ],
+      "rationale": "Lateral-head triceps work with easy load steps."
+    },
+    {
+      "name": "Overhead Cable Triceps Extension",
+      "muscleGroup": "arms",
+      "equipment": "cable",
+      "pattern": "triceps",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Dumbbell Overhead Triceps Extension"
+      ],
+      "rationale": "Long-head triceps stretch for a second triceps slot."
+    },
+    {
+      "name": "Dumbbell Overhead Triceps Extension",
+      "muscleGroup": "arms",
+      "equipment": "dumbbell",
+      "pattern": "triceps",
+      "role": "isolation",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Triceps Pushdown"
+      ],
+      "rationale": "Long-head triceps work when cables are unavailable."
+    },
+    {
+      "name": "Barbell Back Squat",
+      "muscleGroup": "legs",
+      "equipment": "barbell",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "barbell"
+      ],
+      "repBias": "low",
+      "substitutions": [
+        "Smith Machine Squat",
+        "Goblet Squat"
+      ],
+      "rationale": "Highest-loadable squat pattern when a barbell + rack exist."
+    },
+    {
+      "name": "Smith Machine Squat",
+      "muscleGroup": "legs",
+      "equipment": "machine",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "smith"
+      ],
+      "repBias": "low",
+      "substitutions": [
+        "Goblet Squat",
+        "Leg Press"
+      ],
+      "rationale": "Fixed-path squat you can grind solo; heavy-day quad driver."
+    },
+    {
+      "name": "Leg Press",
+      "muscleGroup": "legs",
+      "equipment": "machine",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "leg-press"
+      ],
+      "substitutions": [
+        "Smith Machine Squat",
+        "Goblet Squat"
+      ],
+      "rationale": "High-load quad compound with a low stability demand."
+    },
+    {
+      "name": "Goblet Squat",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Bulgarian Split Squat"
+      ],
+      "rationale": "Dumbbell-only squat; covers quads when machines are scarce."
+    },
+    {
+      "name": "Bulgarian Split Squat",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "dumbbell"
+      ],
+      "isUnilateral": true,
+      "substitutions": [
+        "Goblet Squat"
+      ],
+      "rationale": "Unilateral quad/glute work needing only dumbbells."
+    },
+    {
+      "name": "Dumbbell Romanian Deadlift",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "hinge",
+      "role": "compound",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Smith Machine Romanian Deadlift"
+      ],
+      "rationale": "Hamstring/glute hinge that only needs dumbbells."
+    },
+    {
+      "name": "Smith Machine Romanian Deadlift",
+      "muscleGroup": "legs",
+      "equipment": "machine",
+      "pattern": "hinge",
+      "role": "compound",
+      "requires": [
+        "smith"
+      ],
+      "substitutions": [
+        "Dumbbell Romanian Deadlift"
+      ],
+      "rationale": "Loadable hinge on a fixed path for heavier posterior-chain work."
+    },
+    {
+      "name": "Barbell Romanian Deadlift",
+      "muscleGroup": "legs",
+      "equipment": "barbell",
+      "pattern": "hinge",
+      "role": "compound",
+      "requires": [
+        "barbell"
+      ],
+      "substitutions": [
+        "Dumbbell Romanian Deadlift"
+      ],
+      "rationale": "Heaviest hinge option when a barbell is available."
+    },
+    {
+      "name": "Leg Curl",
+      "muscleGroup": "legs",
+      "equipment": "machine",
+      "pattern": "ham-iso",
+      "role": "isolation",
+      "requires": [
+        "leg-curl"
+      ],
+      "substitutions": [
+        "Dumbbell Romanian Deadlift"
+      ],
+      "rationale": "Direct knee-flexion hamstring work the hinge does not cover."
+    },
+    {
+      "name": "Leg Extension",
+      "muscleGroup": "legs",
+      "equipment": "machine",
+      "pattern": "quad-iso",
+      "role": "isolation",
+      "requires": [
+        "leg-extension"
+      ],
+      "substitutions": [
+        "Goblet Squat"
+      ],
+      "rationale": "Direct quad isolation to top up knee-extension volume."
+    },
+    {
+      "name": "Standing Dumbbell Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "dumbbell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Smith Machine Calf Raise"
+      ],
+      "rationale": "Calf work needing only dumbbells; high-rep by nature."
+    },
+    {
+      "name": "Smith Machine Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "machine",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "smith"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Standing Dumbbell Calf Raise"
+      ],
+      "rationale": "Heavier loadable calf raise on the Smith bar."
+    },
+    {
+      "name": "Cable Crunch",
+      "muscleGroup": "core",
+      "equipment": "cable",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Plank"
+      ],
+      "rationale": "Loadable ab flexion that progresses like any other lift."
+    },
+    {
+      "name": "Hanging Leg Raise",
+      "muscleGroup": "core",
+      "equipment": "bodyweight",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "pullup-bar"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Plank"
+      ],
+      "rationale": "Lower-ab bias when a bar is available."
+    },
+    {
+      "name": "Plank",
+      "muscleGroup": "core",
+      "equipment": "bodyweight",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "repBias": "high",
+      "rationale": "Equipment-free core brace; the universal fallback."
+    },
+    {
+      "name": "Cable Chest Press",
+      "muscleGroup": "chest",
+      "equipment": "cable",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Barbell Bench Press",
+        "Smith Machine Bench Press",
+        "Dumbbell Bench Press",
+        "Incline Dumbbell Press",
+        "Barbell Floor Press",
+        "Dumbbell Floor Press",
+        "Kettlebell Floor Press",
+        "Push-Up"
+      ],
+      "rationale": "Constant-tension standing/seated cable press for chest, front delts and triceps with easy stack micro-loading and no bench."
+    },
+    {
+      "name": "Barbell Floor Press",
+      "muscleGroup": "chest",
+      "equipment": "barbell",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "barbell"
+      ],
+      "substitutions": [
+        "Barbell Bench Press",
+        "Smith Machine Bench Press",
+        "Dumbbell Bench Press",
+        "Cable Chest Press",
+        "Dumbbell Floor Press",
+        "Kettlebell Floor Press",
+        "Push-Up"
+      ],
+      "rationale": "Bench-free heavy barbell press from the floor; chest with strong triceps-lockout emphasis when a barbell but no bench is available."
+    },
+    {
+      "name": "Dumbbell Floor Press",
+      "muscleGroup": "chest",
+      "equipment": "dumbbell",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Dumbbell Bench Press",
+        "Cable Chest Press",
+        "Barbell Floor Press",
+        "Kettlebell Floor Press",
+        "Push-Up"
+      ],
+      "rationale": "Bench-free dumbbell horizontal press loading chest and triceps through a joint-friendly partial ROM; the dumbbell-only floor option."
+    },
+    {
+      "name": "Kettlebell Floor Press",
+      "muscleGroup": "chest",
+      "equipment": "kettlebell",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "kettlebell"
+      ],
+      "substitutions": [
+        "Dumbbell Floor Press",
+        "Cable Chest Press",
+        "Barbell Floor Press",
+        "Push-Up"
+      ],
+      "rationale": "Kettlebell floor press; the offset load presses chest, front delts and triceps when kettlebells are the only free weight."
+    },
+    {
+      "name": "Decline Push-Up",
+      "muscleGroup": "chest",
+      "equipment": "bodyweight",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Push-Up",
+        "Incline Push-Up",
+        "Dumbbell Floor Press"
+      ],
+      "rationale": "Feet-elevated push-up shifts load over the hands to bias upper chest and front delts; harder no-equipment progression above the flat push-up."
+    },
+    {
+      "name": "Incline Push-Up",
+      "muscleGroup": "chest",
+      "equipment": "bodyweight",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Push-Up",
+        "Decline Push-Up"
+      ],
+      "rationale": "Hands-elevated regression that reduces load so a beginner or returning lifter still trains the chest/front-delt/triceps press; lower the surface to progress."
+    },
+    {
+      "name": "Resistance Band Chest Press",
+      "muscleGroup": "chest",
+      "equipment": "other",
+      "pattern": "horizontal-push",
+      "role": "compound",
+      "requires": [
+        "band"
+      ],
+      "substitutions": [
+        "Push-Up",
+        "Cable Chest Press",
+        "Dumbbell Floor Press"
+      ],
+      "rationale": "Anchored band press reproducing the horizontal-push arc with resistance peaking at lockout; documented overload option below Push-Up because it needs a band not in the capability vocab."
+    },
+    {
+      "name": "Incline Dumbbell Fly",
+      "muscleGroup": "chest",
+      "equipment": "dumbbell",
+      "pattern": "chest-iso",
+      "role": "isolation",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Cable Crossover Fly",
+        "Dumbbell Fly",
+        "Floor Dumbbell Fly",
+        "Kettlebell Fly",
+        "Standing Resistance Band Fly",
+        "Sliding Floor Fly (Gliding Disc Fly)"
+      ],
+      "rationale": "Incline angle biases the clavicular (upper) pec fibers and delivers a deep loaded stretch; placed below the flat fly because the weaker incline position handles less load."
+    },
+    {
+      "name": "Floor Dumbbell Fly",
+      "muscleGroup": "chest",
+      "equipment": "dumbbell",
+      "pattern": "chest-iso",
+      "role": "isolation",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Dumbbell Fly",
+        "Cable Crossover Fly",
+        "Incline Dumbbell Fly",
+        "Kettlebell Fly",
+        "Sliding Floor Fly (Gliding Disc Fly)"
+      ],
+      "rationale": "The floor caps the descent at a shoulder-safe depth but preserves the pec-adduction fly stimulus, so a lifter with dumbbells but no bench still trains the pattern."
+    },
+    {
+      "name": "Kettlebell Fly",
+      "muscleGroup": "chest",
+      "equipment": "kettlebell",
+      "pattern": "chest-iso",
+      "role": "isolation",
+      "requires": [
+        "kettlebell"
+      ],
+      "substitutions": [
+        "Dumbbell Fly",
+        "Floor Dumbbell Fly",
+        "Cable Crossover Fly",
+        "Sliding Floor Fly (Gliding Disc Fly)"
+      ],
+      "rationale": "Same horizontal-adduction fly path when a kettlebell is the only implement; the offset load adds a control demand. Niche but the only kettlebell-only fly."
+    },
+    {
+      "name": "Standing Resistance Band Fly",
+      "muscleGroup": "chest",
+      "equipment": "other",
+      "pattern": "chest-iso",
+      "role": "isolation",
+      "requires": [
+        "band"
+      ],
+      "substitutions": [
+        "Cable Crossover Fly",
+        "Floor Dumbbell Fly",
+        "Sliding Floor Fly (Gliding Disc Fly)"
+      ],
+      "rationale": "An anchored band gives ascending tension peaking at full adduction, mirroring the cable fly's strength curve; portable and joint-friendly but needs a band."
+    },
+    {
+      "name": "Sliding Floor Fly (Gliding Disc Fly)",
+      "muscleGroup": "chest",
+      "equipment": "bodyweight",
+      "pattern": "chest-iso",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Standing Resistance Band Fly",
+        "Floor Dumbbell Fly",
+        "Cable Crossover Fly"
+      ],
+      "rationale": "From a plank on towels/sliders, sliding the hands apart and squeezing back loads the pecs through horizontal adduction against bodyweight; a true zero-equipment fly."
+    },
+    {
+      "name": "Landmine / T-Bar Row",
+      "muscleGroup": "back",
+      "equipment": "barbell",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "barbell"
+      ],
+      "substitutions": [
+        "Barbell Row",
+        "Smith Machine Bent-Over Row",
+        "Seated Cable Row",
+        "Chest-Supported Dumbbell Row",
+        "One-Arm Dumbbell Row",
+        "Kettlebell Bent-Over Row",
+        "Inverted Row (Bodyweight Row)",
+        "Under-Table Bodyweight Row"
+      ],
+      "rationale": "One barbell end anchored in a corner/landmine; the neutral-grip arc keeps tension on the mid-back and is nearly as loadable as a free barbell row, far less grip/balance limited."
+    },
+    {
+      "name": "Smith Machine Bent-Over Row",
+      "muscleGroup": "back",
+      "equipment": "machine",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "smith"
+      ],
+      "substitutions": [
+        "Barbell Row",
+        "Landmine / T-Bar Row",
+        "Seated Cable Row",
+        "Chest-Supported Dumbbell Row",
+        "One-Arm Dumbbell Row",
+        "Kettlebell Bent-Over Row"
+      ],
+      "rationale": "Fixed near-vertical bar path removes stabilization demand so you can chase progressive load on the lats/mid-back in a machine-like groove."
+    },
+    {
+      "name": "Kettlebell Bent-Over Row",
+      "muscleGroup": "back",
+      "equipment": "kettlebell",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "kettlebell"
+      ],
+      "substitutions": [
+        "One-Arm Dumbbell Row",
+        "Seated Cable Row",
+        "Chest-Supported Dumbbell Row",
+        "Barbell Row",
+        "Landmine / T-Bar Row",
+        "Band Bent-Over Row",
+        "Under-Table Bodyweight Row"
+      ],
+      "rationale": "Same bent-over rowing pattern loaded by a kettlebell; the offset bell allows a slightly longer pull and deep lat contraction when only KBs are on hand."
+    },
+    {
+      "name": "Band Bent-Over Row",
+      "muscleGroup": "back",
+      "equipment": "other",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "band"
+      ],
+      "substitutions": [
+        "One-Arm Dumbbell Row",
+        "Kettlebell Bent-Over Row",
+        "Inverted Row (Bodyweight Row)",
+        "Under-Table Bodyweight Row"
+      ],
+      "rationale": "An anchored or foot-pinned band reproduces the horizontal pull with rising tension at peak contraction; a portable mid-back overload when no weights exist (needs a band)."
+    },
+    {
+      "name": "Inverted Row (Bodyweight Row)",
+      "muscleGroup": "back",
+      "equipment": "bodyweight",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "bodyweight",
+        "barbell"
+      ],
+      "substitutions": [
+        "Under-Table Bodyweight Row",
+        "Band Bent-Over Row",
+        "One-Arm Dumbbell Row",
+        "Seated Cable Row"
+      ],
+      "rationale": "Genuine bodyweight horizontal pull under a waist-high bar (barbell in a rack or Smith); scalable by body angle, foot elevation or a vest."
+    },
+    {
+      "name": "Under-Table Bodyweight Row",
+      "muscleGroup": "back",
+      "equipment": "bodyweight",
+      "pattern": "horizontal-pull",
+      "role": "compound",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Inverted Row (Bodyweight Row)",
+        "Band Bent-Over Row",
+        "One-Arm Dumbbell Row"
+      ],
+      "rationale": "Zero-equipment fallback: lie under a sturdy table, grip the edge and pull the chest up, driving the same scapular retraction and lat pull with only bodyweight."
+    },
+    {
+      "name": "Weighted Pull-Up",
+      "muscleGroup": "back",
+      "equipment": "dumbbell",
+      "pattern": "vertical-pull",
+      "role": "compound",
+      "requires": [
+        "pullup-bar",
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Lat Pulldown",
+        "Pull-Up",
+        "Kneeling Cable Lat Pulldown",
+        "Band-Assisted Pull-Up",
+        "Banded Lat Pulldown"
+      ],
+      "rationale": "Adds external load (a dumbbell between the feet or a loaded belt) to a full-ROM vertical pull, driving the lats through their strongest range with the highest raw loadability of any bar option."
+    },
+    {
+      "name": "Band-Assisted Pull-Up",
+      "muscleGroup": "back",
+      "equipment": "other",
+      "pattern": "vertical-pull",
+      "role": "compound",
+      "requires": [
+        "pullup-bar",
+        "band"
+      ],
+      "substitutions": [
+        "Pull-Up",
+        "Weighted Pull-Up",
+        "Lat Pulldown",
+        "Kneeling Cable Lat Pulldown",
+        "Banded Lat Pulldown"
+      ],
+      "rationale": "A band over the bar offloads part of bodyweight so a lifter who cannot yet do a strict pull-up trains the exact vertical-pull ROM under near-bodyweight lat tension; progress to thinner bands (needs a band)."
+    },
+    {
+      "name": "Banded Lat Pulldown",
+      "muscleGroup": "back",
+      "equipment": "other",
+      "pattern": "vertical-pull",
+      "role": "compound",
+      "requires": [
+        "band"
+      ],
+      "substitutions": [
+        "Lat Pulldown",
+        "Kneeling Cable Lat Pulldown",
+        "Band-Assisted Pull-Up",
+        "Pull-Up"
+      ],
+      "rationale": "A band anchored overhead (doorframe, rafter, park bar) recreates the pulldown with accommodating resistance; the only vertical pull needing no machine and no pull-up strength, but needs a band + overhead anchor."
+    },
+    {
+      "name": "Barbell Overhead Press",
+      "muscleGroup": "shoulders",
+      "equipment": "barbell",
+      "pattern": "vertical-push",
+      "role": "compound",
+      "requires": [
+        "barbell"
+      ],
+      "substitutions": [
+        "Machine Shoulder Press",
+        "Smith Machine Overhead Press",
+        "Seated Dumbbell Shoulder Press",
+        "Standing Dumbbell Overhead Press",
+        "Kettlebell Overhead Press",
+        "Half-Kneeling Cable Overhead Press",
+        "Wall Handstand Push-Up",
+        "Pike Push-Up"
+      ],
+      "rationale": "Heaviest absolute load and cleanest progressive overload through a full vertical press ROM, maximally stressing the anterior and medial delts."
+    },
+    {
+      "name": "Standing Dumbbell Overhead Press",
+      "muscleGroup": "shoulders",
+      "equipment": "dumbbell",
+      "pattern": "vertical-push",
+      "role": "compound",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Barbell Overhead Press",
+        "Machine Shoulder Press",
+        "Smith Machine Overhead Press",
+        "Seated Dumbbell Shoulder Press",
+        "Kettlebell Overhead Press",
+        "Half-Kneeling Cable Overhead Press",
+        "Pike Push-Up"
+      ],
+      "rationale": "Delt-driven vertical press with no bench; the core stabilizes so load is slightly lighter but the full overhead stimulus is preserved."
+    },
+    {
+      "name": "Kettlebell Overhead Press",
+      "muscleGroup": "shoulders",
+      "equipment": "kettlebell",
+      "pattern": "vertical-push",
+      "role": "compound",
+      "requires": [
+        "kettlebell"
+      ],
+      "substitutions": [
+        "Barbell Overhead Press",
+        "Standing Dumbbell Overhead Press",
+        "Half-Kneeling Cable Overhead Press",
+        "Pike Push-Up"
+      ],
+      "rationale": "Offset kettlebell load in the rack keeps constant tension on the delts to lockout; the go-to vertical press when only kettlebells are on hand."
+    },
+    {
+      "name": "Half-Kneeling Cable Overhead Press",
+      "muscleGroup": "shoulders",
+      "equipment": "cable",
+      "pattern": "vertical-push",
+      "role": "compound",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Machine Shoulder Press",
+        "Barbell Overhead Press",
+        "Standing Dumbbell Overhead Press",
+        "Kettlebell Overhead Press",
+        "Pike Push-Up"
+      ],
+      "rationale": "Cable delivers constant tension to lockout while the half-kneeling stance blocks leg drive, keeping the delts loaded through the whole press."
+    },
+    {
+      "name": "Wall Handstand Push-Up",
+      "muscleGroup": "shoulders",
+      "equipment": "bodyweight",
+      "pattern": "vertical-push",
+      "role": "compound",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Pike Push-Up",
+        "Barbell Overhead Press",
+        "Standing Dumbbell Overhead Press"
+      ],
+      "rationale": "Presses near-full bodyweight vertically against a wall; the highest-stimulus zero-equipment delt press for stronger lifters."
+    },
+    {
+      "name": "Pike Push-Up",
+      "muscleGroup": "shoulders",
+      "equipment": "bodyweight",
+      "pattern": "vertical-push",
+      "role": "compound",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Wall Handstand Push-Up",
+        "Standing Dumbbell Overhead Press",
+        "Barbell Overhead Press"
+      ],
+      "rationale": "Hips-high position angles the torso vertical so bodyweight loads the delts like a press; scalable so anyone can train the pattern with no equipment."
+    },
+    {
+      "name": "Kettlebell Lateral Raise",
+      "muscleGroup": "shoulders",
+      "equipment": "kettlebell",
+      "pattern": "side-delt",
+      "role": "isolation",
+      "requires": [
+        "kettlebell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Lateral Raise",
+        "Dumbbell Lateral Raise",
+        "Landmine Lateral Raise",
+        "Band Lateral Raise",
+        "Self-Resisted Lateral Raise"
+      ],
+      "rationale": "Same frontal-plane abduction as the dumbbell version for KB-only lifters; the bell's offset mass shifts the peak-tension point slightly but still isolates the lateral delt."
+    },
+    {
+      "name": "Landmine Lateral Raise",
+      "muscleGroup": "shoulders",
+      "equipment": "barbell",
+      "pattern": "side-delt",
+      "role": "isolation",
+      "requires": [
+        "barbell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Lateral Raise",
+        "Dumbbell Lateral Raise",
+        "Kettlebell Lateral Raise",
+        "Band Lateral Raise",
+        "Self-Resisted Lateral Raise"
+      ],
+      "rationale": "Single-arm abduction against a barbell in a landmine; a real but slightly awkward isolation option when only a barbell is available, loading the lateral delt across the mid-range."
+    },
+    {
+      "name": "Band Lateral Raise",
+      "muscleGroup": "shoulders",
+      "equipment": "other",
+      "pattern": "side-delt",
+      "role": "isolation",
+      "requires": [
+        "band"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Lateral Raise",
+        "Dumbbell Lateral Raise",
+        "Kettlebell Lateral Raise",
+        "Self-Resisted Lateral Raise"
+      ],
+      "rationale": "An ascending-tension band anchored under the foot mimics the cable's line of pull, keeping tension high into the top of the raise; an effective home/travel option but needs a band."
+    },
+    {
+      "name": "Self-Resisted Lateral Raise",
+      "muscleGroup": "shoulders",
+      "equipment": "bodyweight",
+      "pattern": "side-delt",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Band Lateral Raise",
+        "Dumbbell Lateral Raise",
+        "Cable Lateral Raise"
+      ],
+      "rationale": "The free hand presses down on the raising arm to supply graded manual resistance through full-ROM abduction; the only true zero-equipment lateral-delt isolation."
+    },
+    {
+      "name": "Cross-Body Cable Reverse Fly",
+      "muscleGroup": "shoulders",
+      "equipment": "cable",
+      "pattern": "rear-delt",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Face Pull",
+        "Chest-Supported Reverse Dumbbell Fly",
+        "Reverse Dumbbell Fly",
+        "Kettlebell Reverse Fly",
+        "Band Pull-Apart",
+        "Prone Reverse Fly"
+      ],
+      "rationale": "Constant cable tension through the full transverse-abduction arc plus micro-loading makes this the most controllable, progressible rear-delt isolation the app can model."
+    },
+    {
+      "name": "Chest-Supported Reverse Dumbbell Fly",
+      "muscleGroup": "shoulders",
+      "equipment": "dumbbell",
+      "pattern": "rear-delt",
+      "role": "isolation",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cross-Body Cable Reverse Fly",
+        "Reverse Dumbbell Fly",
+        "Kettlebell Reverse Fly",
+        "Band Pull-Apart",
+        "Prone Reverse Fly"
+      ],
+      "rationale": "Bracing the torso face-down on an incline bench removes hip/back momentum, so the rear delt performs the horizontal abduction in strict isolation."
+    },
+    {
+      "name": "Kettlebell Reverse Fly",
+      "muscleGroup": "shoulders",
+      "equipment": "kettlebell",
+      "pattern": "rear-delt",
+      "role": "isolation",
+      "requires": [
+        "kettlebell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Reverse Dumbbell Fly",
+        "Chest-Supported Reverse Dumbbell Fly",
+        "Cross-Body Cable Reverse Fly",
+        "Band Pull-Apart",
+        "Prone Reverse Fly"
+      ],
+      "rationale": "Identical bent-over horizontal-abduction pattern loaded with kettlebells, preserving the rear-delt stimulus when a dumbbell set isn't on hand."
+    },
+    {
+      "name": "Band Pull-Apart",
+      "muscleGroup": "shoulders",
+      "equipment": "other",
+      "pattern": "rear-delt",
+      "role": "isolation",
+      "requires": [
+        "band"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cross-Body Cable Reverse Fly",
+        "Reverse Dumbbell Fly",
+        "Kettlebell Reverse Fly",
+        "Prone Reverse Fly"
+      ],
+      "rationale": "Pulling a band apart at shoulder height is pure horizontal abduction whose tension rises into the contracted position; an excellent ultra-portable rear-delt isolation but needs a band."
+    },
+    {
+      "name": "Prone Reverse Fly",
+      "muscleGroup": "shoulders",
+      "equipment": "bodyweight",
+      "pattern": "rear-delt",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Band Pull-Apart",
+        "Reverse Dumbbell Fly",
+        "Cross-Body Cable Reverse Fly"
+      ],
+      "rationale": "Lying face-down and raising the arms in a wide horizontal arc against gravity isolates the rear delt through the same transverse abduction with arm-weight only; the true zero-equipment floor."
+    },
+    {
+      "name": "Barbell Curl",
+      "muscleGroup": "arms",
+      "equipment": "barbell",
+      "pattern": "biceps",
+      "role": "isolation",
+      "requires": [
+        "barbell"
+      ],
+      "substitutions": [
+        "Cable Biceps Curl",
+        "Incline Dumbbell Curl",
+        "Dumbbell Biceps Curl",
+        "Hammer Curl",
+        "Kettlebell Curl",
+        "Resistance Band Curl",
+        "Self-Resisted Biceps Curl"
+      ],
+      "rationale": "A rigid bar lets you load more total weight and add the smallest relative jumps of any curl, making it the most progressible way to overload the biceps in strict elbow flexion."
+    },
+    {
+      "name": "Incline Dumbbell Curl",
+      "muscleGroup": "arms",
+      "equipment": "dumbbell",
+      "pattern": "biceps",
+      "role": "isolation",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Barbell Curl",
+        "Cable Biceps Curl",
+        "Dumbbell Biceps Curl",
+        "Hammer Curl",
+        "Kettlebell Curl",
+        "Resistance Band Curl",
+        "Self-Resisted Biceps Curl"
+      ],
+      "rationale": "Reclining on the bench drops the elbows behind the torso, loading the biceps long head under a deep stretch; a strong hypertrophy stimulus unreachable standing."
+    },
+    {
+      "name": "Kettlebell Curl",
+      "muscleGroup": "arms",
+      "equipment": "kettlebell",
+      "pattern": "biceps",
+      "role": "isolation",
+      "requires": [
+        "kettlebell"
+      ],
+      "substitutions": [
+        "Dumbbell Biceps Curl",
+        "Barbell Curl",
+        "Cable Biceps Curl",
+        "Resistance Band Curl",
+        "Self-Resisted Biceps Curl"
+      ],
+      "rationale": "A kettlebell curls on the same elbow-flexion path as a dumbbell with the load hanging below the hand, keeping tension on the biceps for athletes who only own bells."
+    },
+    {
+      "name": "Resistance Band Curl",
+      "muscleGroup": "arms",
+      "equipment": "other",
+      "pattern": "biceps",
+      "role": "isolation",
+      "requires": [
+        "band"
+      ],
+      "substitutions": [
+        "Cable Biceps Curl",
+        "Dumbbell Biceps Curl",
+        "Self-Resisted Biceps Curl"
+      ],
+      "rationale": "A band anchored underfoot reproduces strict elbow-flexion curls with ascending resistance peaking at full contraction; portable and joint-friendly but needs a band."
+    },
+    {
+      "name": "Self-Resisted Biceps Curl",
+      "muscleGroup": "arms",
+      "equipment": "bodyweight",
+      "pattern": "biceps",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Resistance Band Curl",
+        "Dumbbell Biceps Curl",
+        "Cable Biceps Curl"
+      ],
+      "rationale": "The free hand or a towel underfoot supplies manual resistance so you curl concentrically and fight the eccentric hard; a genuine progressible biceps isolation with zero equipment."
+    },
+    {
+      "name": "Barbell Lying Triceps Extension (Skull Crusher)",
+      "muscleGroup": "arms",
+      "equipment": "barbell",
+      "pattern": "triceps",
+      "role": "isolation",
+      "requires": [
+        "barbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Triceps Pushdown",
+        "Overhead Cable Triceps Extension",
+        "Dumbbell Lying Triceps Extension",
+        "Dumbbell Overhead Triceps Extension",
+        "Kettlebell Overhead Triceps Extension",
+        "Band Triceps Pushdown",
+        "Bodyweight Triceps Extension (Bar/Table)"
+      ],
+      "rationale": "Heaviest, most progressively loadable triceps isolation; single-joint elbow extension loads all three heads and the bar-behind-the-head path stretches the long head."
+    },
+    {
+      "name": "Dumbbell Lying Triceps Extension",
+      "muscleGroup": "arms",
+      "equipment": "dumbbell",
+      "pattern": "triceps",
+      "role": "isolation",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Barbell Lying Triceps Extension (Skull Crusher)",
+        "Triceps Pushdown",
+        "Dumbbell Overhead Triceps Extension",
+        "Kettlebell Overhead Triceps Extension",
+        "Band Triceps Pushdown",
+        "Bodyweight Triceps Extension (Bar/Table)"
+      ],
+      "rationale": "Reproduces the skull-crusher elbow-extension pattern with a pair of dumbbells; each arm loads independently, no barbell or cable needed."
+    },
+    {
+      "name": "Kettlebell Overhead Triceps Extension",
+      "muscleGroup": "arms",
+      "equipment": "kettlebell",
+      "pattern": "triceps",
+      "role": "isolation",
+      "requires": [
+        "kettlebell"
+      ],
+      "substitutions": [
+        "Dumbbell Overhead Triceps Extension",
+        "Overhead Cable Triceps Extension",
+        "Dumbbell Lying Triceps Extension",
+        "Band Triceps Pushdown",
+        "Bodyweight Triceps Extension (Bar/Table)"
+      ],
+      "rationale": "Two-hand overhead single-joint extension: the shoulder stays fixed and only the elbow bends so the bell drops behind the head, loading the long head in a deep stretch with one kettlebell and no bench."
+    },
+    {
+      "name": "Band Triceps Pushdown",
+      "muscleGroup": "arms",
+      "equipment": "other",
+      "pattern": "triceps",
+      "role": "isolation",
+      "requires": [
+        "band"
+      ],
+      "substitutions": [
+        "Triceps Pushdown",
+        "Overhead Cable Triceps Extension",
+        "Bodyweight Triceps Extension (Bar/Table)"
+      ],
+      "rationale": "A band anchored overhead reproduces the cable pushdown; accommodating resistance peaks at lockout and scales by band thickness or step-back, but needs a band."
+    },
+    {
+      "name": "Bodyweight Triceps Extension (Bar/Table)",
+      "muscleGroup": "arms",
+      "equipment": "bodyweight",
+      "pattern": "triceps",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Band Triceps Pushdown",
+        "Dumbbell Overhead Triceps Extension",
+        "Triceps Pushdown"
+      ],
+      "rationale": "True single-joint elbow extension against any waist-high bar, sturdy table edge or strap; keep the body rigid and bend only at the elbows, raising or lowering the anchor to scale - zero equipment."
+    },
+    {
+      "name": "Barbell Front Squat",
+      "muscleGroup": "legs",
+      "equipment": "barbell",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "barbell"
+      ],
+      "repBias": "low",
+      "substitutions": [
+        "Barbell Back Squat",
+        "Barbell Landmine Squat",
+        "Cable Belt Squat",
+        "Smith Machine Squat",
+        "Leg Press",
+        "Double Kettlebell Front Squat",
+        "Dumbbell Squat",
+        "Goblet Squat",
+        "Kettlebell Goblet Squat",
+        "Dumbbell Step-Up",
+        "Bulgarian Split Squat",
+        "Pistol Squat",
+        "Bulgarian Split Squat (Bodyweight)",
+        "Bodyweight Squat"
+      ],
+      "rationale": "Front-rack load forces an upright torso and deep knee flexion, maximizing quad recruitment while the glutes drive the ascent; the most loadable quad-biased squat."
+    },
+    {
+      "name": "Barbell Landmine Squat",
+      "muscleGroup": "legs",
+      "equipment": "barbell",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "barbell"
+      ],
+      "repBias": "low",
+      "substitutions": [
+        "Barbell Back Squat",
+        "Barbell Front Squat",
+        "Cable Belt Squat",
+        "Smith Machine Squat",
+        "Leg Press",
+        "Dumbbell Squat",
+        "Goblet Squat"
+      ],
+      "rationale": "The landmine's fixed arc keeps the load anchored and the spine near-vertical, letting a lifter with no rack load quads and glutes heavily and knee-friendly."
+    },
+    {
+      "name": "Cable Belt Squat",
+      "muscleGroup": "legs",
+      "equipment": "cable",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Leg Press",
+        "Barbell Back Squat",
+        "Barbell Front Squat",
+        "Barbell Landmine Squat",
+        "Smith Machine Squat",
+        "Dumbbell Squat"
+      ],
+      "rationale": "Cable/belt loading pulls resistance straight down through the hips with no grip limit, overloading quads and glutes with essentially zero spinal compression; more loadable than the grip-capped free-weight options."
+    },
+    {
+      "name": "Double Kettlebell Front Squat",
+      "muscleGroup": "legs",
+      "equipment": "kettlebell",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "kettlebell"
+      ],
+      "substitutions": [
+        "Dumbbell Squat",
+        "Goblet Squat",
+        "Kettlebell Goblet Squat",
+        "Cable Belt Squat",
+        "Barbell Front Squat"
+      ],
+      "rationale": "Two racked bells reproduce the front-squat torso demand and full knee flexion, loading quads and glutes bilaterally without any barbell or rack."
+    },
+    {
+      "name": "Dumbbell Squat",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Goblet Squat",
+        "Double Kettlebell Front Squat",
+        "Kettlebell Goblet Squat",
+        "Dumbbell Step-Up",
+        "Cable Belt Squat",
+        "Bulgarian Split Squat",
+        "Bodyweight Squat"
+      ],
+      "rationale": "Holding two dumbbells at the sides removes the front-rack loading ceiling of a goblet, so bilateral quad/glute tension stays high; grip becomes the limiter."
+    },
+    {
+      "name": "Kettlebell Goblet Squat",
+      "muscleGroup": "legs",
+      "equipment": "kettlebell",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "kettlebell"
+      ],
+      "substitutions": [
+        "Goblet Squat",
+        "Dumbbell Squat",
+        "Double Kettlebell Front Squat",
+        "Bodyweight Squat"
+      ],
+      "rationale": "A single front-loaded bell cues depth and an upright torso through full ROM for quads and glutes; the kettlebell counterpart to the app's dumbbell Goblet Squat, capped by single-bell load."
+    },
+    {
+      "name": "Dumbbell Step-Up",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Bulgarian Split Squat",
+        "Dumbbell Squat",
+        "Goblet Squat",
+        "Pistol Squat",
+        "Bulgarian Split Squat (Bodyweight)"
+      ],
+      "rationale": "Driving through one leg onto a bench delivers heavy unilateral quad and glute work with full knee and hip extension, easily loaded by the dumbbells in hand."
+    },
+    {
+      "name": "Pistol Squat",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Bulgarian Split Squat (Bodyweight)",
+        "Bodyweight Squat",
+        "Banded Squat",
+        "Bulgarian Split Squat",
+        "Dumbbell Step-Up"
+      ],
+      "rationale": "A full single-leg squat loads each quad and glute with all of bodyweight through a deep ROM; genuine progressive overload with no equipment - the highest-overload bodyweight option."
+    },
+    {
+      "name": "Bulgarian Split Squat (Bodyweight)",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "bench"
+      ],
+      "substitutions": [
+        "Pistol Squat",
+        "Bodyweight Squat",
+        "Bulgarian Split Squat",
+        "Dumbbell Step-Up"
+      ],
+      "rationale": "Rear-foot-elevated single-leg squatting concentrates bodyweight on the lead-leg quad and glute; a lower-skill unilateral step below the pistol (the bench only supplies rear-foot elevation, any knee-height surface works)."
+    },
+    {
+      "name": "Banded Squat",
+      "muscleGroup": "legs",
+      "equipment": "other",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "band"
+      ],
+      "substitutions": [
+        "Bodyweight Squat",
+        "Pistol Squat",
+        "Bulgarian Split Squat (Bodyweight)"
+      ],
+      "rationale": "A band under the feet and over the shoulders adds accommodating resistance to a bilateral bodyweight squat when no free weights exist; tension peaks near lockout and goes slack at the bottom, so the weakest loaded rung (needs a band)."
+    },
+    {
+      "name": "Bodyweight Squat",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "squat",
+      "role": "compound",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Banded Squat",
+        "Bulgarian Split Squat (Bodyweight)",
+        "Pistol Squat",
+        "Goblet Squat"
+      ],
+      "rationale": "Full-depth air squats train the identical knee- and hip-extension pattern through complete ROM; the universal zero-equipment floor that keeps quads and glutes trainable for anyone."
+    },
+    {
+      "name": "Barbell Conventional Deadlift",
+      "muscleGroup": "legs",
+      "equipment": "barbell",
+      "pattern": "hinge",
+      "role": "compound",
+      "requires": [
+        "barbell"
+      ],
+      "repBias": "low",
+      "substitutions": [
+        "Barbell Romanian Deadlift",
+        "Smith Machine Romanian Deadlift",
+        "Kettlebell Romanian Deadlift",
+        "Dumbbell Romanian Deadlift",
+        "Single-Leg Dumbbell Romanian Deadlift",
+        "Cable Pull-Through",
+        "Bodyweight Single-Leg Romanian Deadlift"
+      ],
+      "rationale": "The most loadable hip hinge on earth; progressively overloads the posterior chain to maximal absolute loads no other tier can match."
+    },
+    {
+      "name": "Kettlebell Romanian Deadlift",
+      "muscleGroup": "legs",
+      "equipment": "kettlebell",
+      "pattern": "hinge",
+      "role": "compound",
+      "requires": [
+        "kettlebell"
+      ],
+      "substitutions": [
+        "Dumbbell Romanian Deadlift",
+        "Barbell Romanian Deadlift",
+        "Single-Leg Dumbbell Romanian Deadlift",
+        "Cable Pull-Through",
+        "Bodyweight Single-Leg Romanian Deadlift"
+      ],
+      "rationale": "Reproduces the RDL's slow eccentric hip hinge with an offset bell held close to the shins, loading hamstrings/glutes meaningfully when no barbell is on hand."
+    },
+    {
+      "name": "Single-Leg Dumbbell Romanian Deadlift",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "hinge",
+      "role": "compound",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Dumbbell Romanian Deadlift",
+        "Kettlebell Romanian Deadlift",
+        "Cable Pull-Through",
+        "Bodyweight Single-Leg Romanian Deadlift"
+      ],
+      "rationale": "Loading one leg roughly doubles the relative stimulus per hamstring/glute, so even light dumbbells drive a challenging hip hinge plus a stability demand the bilateral version lacks."
+    },
+    {
+      "name": "Cable Pull-Through",
+      "muscleGroup": "legs",
+      "equipment": "cable",
+      "pattern": "hinge",
+      "role": "compound",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Barbell Romanian Deadlift",
+        "Dumbbell Romanian Deadlift",
+        "Kettlebell Romanian Deadlift",
+        "Single-Leg Dumbbell Romanian Deadlift",
+        "Bodyweight Single-Leg Romanian Deadlift"
+      ],
+      "rationale": "A pure hip hinge with a horizontal resistance vector holding constant tension on the glutes/hamstrings through the whole range including lockout; load capped by the lifter's own bodyweight counterbalance."
+    },
+    {
+      "name": "Banded Good Morning",
+      "muscleGroup": "legs",
+      "equipment": "other",
+      "pattern": "hinge",
+      "role": "compound",
+      "requires": [
+        "band"
+      ],
+      "substitutions": [
+        "Bodyweight Single-Leg Romanian Deadlift",
+        "Cable Pull-Through",
+        "Kettlebell Romanian Deadlift"
+      ],
+      "rationale": "A portable elastic hip hinge adding real external load for glutes/hamstrings when no weights exist; band tension is highest at the top and lowest at the stretched bottom, so it under-loads the hardest range (needs a band)."
+    },
+    {
+      "name": "Bodyweight Single-Leg Romanian Deadlift",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "hinge",
+      "role": "compound",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Single-Leg Dumbbell Romanian Deadlift",
+        "Banded Good Morning",
+        "Cable Pull-Through"
+      ],
+      "rationale": "The zero-equipment floor: standing on one leg puts full mass over a single hamstring/glute through a full hip-hinge range, a genuine training stimulus."
+    },
+    {
+      "name": "Cable Leg Extension (ankle strap, seated)",
+      "muscleGroup": "legs",
+      "equipment": "cable",
+      "pattern": "quad-iso",
+      "role": "isolation",
+      "requires": [
+        "cable",
+        "bench"
+      ],
+      "substitutions": [
+        "Leg Extension",
+        "Seated Dumbbell Leg Extension",
+        "Weighted Sissy Squat",
+        "Reverse Nordic Curl",
+        "Bodyweight Sissy Squat"
+      ],
+      "rationale": "Same open-chain knee-extension path as the machine via a low-pulley ankle strap; constant tension and small pin increments make it the closest smoothly micro-loadable substitute."
+    },
+    {
+      "name": "Seated Dumbbell Leg Extension",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "quad-iso",
+      "role": "isolation",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Leg Extension",
+        "Cable Leg Extension (ankle strap, seated)",
+        "Weighted Sissy Squat",
+        "Reverse Nordic Curl",
+        "Bodyweight Sissy Squat"
+      ],
+      "rationale": "Reproduces the seated open-chain knee-extension motion with a dumbbell pinned between the feet, keeping it single-joint and quad-isolated with only a dumbbell and bench (foot grip caps the load)."
+    },
+    {
+      "name": "Weighted Sissy Squat",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "quad-iso",
+      "role": "isolation",
+      "requires": [
+        "dumbbell"
+      ],
+      "substitutions": [
+        "Leg Extension",
+        "Cable Leg Extension (ankle strap, seated)",
+        "Seated Dumbbell Leg Extension",
+        "Reverse Nordic Curl",
+        "Bodyweight Sissy Squat"
+      ],
+      "rationale": "Hips locked in extension while the knees travel forward into deep flexion, so a held plate/dumbbell loads the quads through a long stretched range; progresses by adding weight."
+    },
+    {
+      "name": "Reverse Nordic Curl",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "quad-iso",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Bodyweight Sissy Squat",
+        "Weighted Sissy Squat",
+        "Seated Dumbbell Leg Extension"
+      ],
+      "rationale": "Kneeling and leaning the torso back lengthens the quads under bodyweight for a potent eccentric knee-extension isolation with zero equipment (progressable by holding a plate)."
+    },
+    {
+      "name": "Bodyweight Sissy Squat",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "quad-iso",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Reverse Nordic Curl",
+        "Weighted Sissy Squat",
+        "Seated Dumbbell Leg Extension"
+      ],
+      "rationale": "Rising onto the toes and leaning back drives the knees forward into deep flexion with hips fully extended, isolating the quads through a big range with no equipment."
+    },
+    {
+      "name": "Standing Single-Leg Cable Leg Curl",
+      "muscleGroup": "legs",
+      "equipment": "cable",
+      "pattern": "ham-iso",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "substitutions": [
+        "Leg Curl",
+        "Dumbbell Lying Leg Curl",
+        "Banded Leg Curl",
+        "Nordic Ham Curl",
+        "Stability-Ball / Slider Leg Curl"
+      ],
+      "rationale": "An ankle-cuff on a low pulley loads pure knee flexion through a full range with constant tension, isolating one hamstring at a time when no dedicated machine is available."
+    },
+    {
+      "name": "Dumbbell Lying Leg Curl",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "ham-iso",
+      "role": "isolation",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "substitutions": [
+        "Leg Curl",
+        "Standing Single-Leg Cable Leg Curl",
+        "Banded Leg Curl",
+        "Nordic Ham Curl",
+        "Stability-Ball / Slider Leg Curl"
+      ],
+      "rationale": "Lying prone and curling a dumbbell gripped between the feet reproduces the machine's knee-flexion isolation with free-weight resistance; grip security is the practical ceiling."
+    },
+    {
+      "name": "Banded Leg Curl",
+      "muscleGroup": "legs",
+      "equipment": "other",
+      "pattern": "ham-iso",
+      "role": "isolation",
+      "requires": [
+        "band"
+      ],
+      "substitutions": [
+        "Leg Curl",
+        "Standing Single-Leg Cable Leg Curl",
+        "Nordic Ham Curl",
+        "Stability-Ball / Slider Leg Curl"
+      ],
+      "rationale": "A band looped at the ankle and anchored low provides accommodating resistance to knee flexion, keeping the hamstrings under tension with portable overload; needs a band."
+    },
+    {
+      "name": "Nordic Ham Curl",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "ham-iso",
+      "role": "isolation",
+      "requires": [
+        "bodyweight",
+        "bench"
+      ],
+      "substitutions": [
+        "Stability-Ball / Slider Leg Curl",
+        "Banded Leg Curl",
+        "Dumbbell Lying Leg Curl",
+        "Standing Single-Leg Cable Leg Curl"
+      ],
+      "rationale": "Anchoring the ankles and lowering the torso forces a maximal eccentric knee-flexion contraction against bodyweight; one of the highest-stimulus hamstring isolations with no external load."
+    },
+    {
+      "name": "Stability-Ball / Slider Leg Curl",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "ham-iso",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "substitutions": [
+        "Nordic Ham Curl",
+        "Banded Leg Curl",
+        "Standing Single-Leg Cable Leg Curl"
+      ],
+      "rationale": "Lying supine with heels on a ball or sliders/towels and dragging them toward the hips isolates knee flexion through a full range using only bodyweight; progress bilateral to single-leg."
+    },
+    {
+      "name": "Leg Press Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "machine",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "leg-press"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Smith Machine Calf Raise",
+        "Barbell Standing Calf Raise",
+        "Standing Dumbbell Calf Raise",
+        "Seated Dumbbell Calf Raise",
+        "Kettlebell Standing Calf Raise",
+        "Standing Cable Calf Raise",
+        "Single-Leg Standing Calf Raise",
+        "Standing Calf Raise"
+      ],
+      "rationale": "Pushing the sled off the balls of the feet with knees near-extended keeps the gastrocnemius the prime mover under huge, spine-free load; the most loadable calf isolation in the set."
+    },
+    {
+      "name": "Barbell Standing Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "barbell",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "barbell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Leg Press Calf Raise",
+        "Smith Machine Calf Raise",
+        "Standing Dumbbell Calf Raise",
+        "Standing Cable Calf Raise",
+        "Single-Leg Standing Calf Raise",
+        "Standing Calf Raise"
+      ],
+      "rationale": "A back-racked barbell delivers heavy axial load for the gastrocnemius when no calf machine or Smith is available; a block under the toes restores full ankle ROM."
+    },
+    {
+      "name": "Seated Dumbbell Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "dumbbell",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "dumbbell",
+        "bench"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Standing Dumbbell Calf Raise",
+        "Leg Press Calf Raise",
+        "Smith Machine Calf Raise",
+        "Standing Cable Calf Raise",
+        "Single-Leg Standing Calf Raise",
+        "Standing Calf Raise"
+      ],
+      "rationale": "Bent-knee seated position with a dumbbell on the thigh biases the soleus - the calf head straight-knee standing raises under-train."
+    },
+    {
+      "name": "Kettlebell Standing Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "kettlebell",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "kettlebell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Standing Dumbbell Calf Raise",
+        "Barbell Standing Calf Raise",
+        "Standing Cable Calf Raise",
+        "Single-Leg Standing Calf Raise",
+        "Standing Calf Raise"
+      ],
+      "rationale": "Identical mechanics to the dumbbell raise for kettlebell-only setups; hold one bell and go single-leg to double the per-calf load when weights are light."
+    },
+    {
+      "name": "Standing Cable Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "cable",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "cable"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Leg Press Calf Raise",
+        "Smith Machine Calf Raise",
+        "Standing Dumbbell Calf Raise",
+        "Single-Leg Standing Calf Raise",
+        "Standing Calf Raise"
+      ],
+      "rationale": "A low-pulley belt or handle supplies constant tension across the ankle's ROM, keeping the calves loaded at the top contraction where free weights unload."
+    },
+    {
+      "name": "Banded Standing Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "other",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "band"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Standing Calf Raise",
+        "Single-Leg Standing Calf Raise",
+        "Standing Cable Calf Raise"
+      ],
+      "rationale": "Standing on a band and driving up to the toes adds accommodating resistance peaking at the top contraction with zero free weights; the home-gym rung but needs a band."
+    },
+    {
+      "name": "Single-Leg Standing Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Standing Calf Raise",
+        "Banded Standing Calf Raise",
+        "Standing Dumbbell Calf Raise"
+      ],
+      "rationale": "One leg bears full bodyweight through a full stretch off a step, delivering a genuine overload stimulus with no equipment; hold a pack/dumbbell to keep progressing."
+    },
+    {
+      "name": "Standing Calf Raise",
+      "muscleGroup": "legs",
+      "equipment": "bodyweight",
+      "pattern": "calf",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Single-Leg Standing Calf Raise",
+        "Banded Standing Calf Raise",
+        "Standing Dumbbell Calf Raise"
+      ],
+      "rationale": "Two-leg bodyweight raises to high reps/failure are the always-available floor - infinitely rep-scalable for beginners or as a finisher."
+    },
+    {
+      "name": "Weighted Decline Sit-Up",
+      "muscleGroup": "core",
+      "equipment": "dumbbell",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "bench",
+        "dumbbell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Crunch",
+        "Weighted Hanging Leg Raise",
+        "Dumbbell Weighted Crunch",
+        "Kettlebell Weighted Sit-Up",
+        "Barbell Rollout",
+        "Hanging Leg Raise",
+        "Lying Leg Raise",
+        "Crunch",
+        "Plank"
+      ],
+      "rationale": "Adds external load to a long trunk-flexion ROM with the decline pre-stretching the rectus; keep the load moderate and bias spinal flexion since sit-ups also recruit hip flexors."
+    },
+    {
+      "name": "Weighted Hanging Leg Raise",
+      "muscleGroup": "core",
+      "equipment": "dumbbell",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "pullup-bar",
+        "dumbbell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Crunch",
+        "Weighted Decline Sit-Up",
+        "Dumbbell Weighted Crunch",
+        "Barbell Rollout",
+        "Hanging Leg Raise",
+        "Lying Leg Raise",
+        "Crunch",
+        "Plank"
+      ],
+      "rationale": "A dumbbell pinched between the feet overloads the lower rectus during posterior-pelvic-tilt flexion; the deliberate tilt keeps it abs-primary rather than a hip-flexor raise."
+    },
+    {
+      "name": "Dumbbell Weighted Crunch",
+      "muscleGroup": "core",
+      "equipment": "dumbbell",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "dumbbell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Crunch",
+        "Weighted Decline Sit-Up",
+        "Kettlebell Weighted Sit-Up",
+        "Crunch",
+        "Lying Leg Raise",
+        "Plank"
+      ],
+      "rationale": "Hugging a single dumbbell to the chest turns the floor crunch into a progressively loadable rectus contraction with no bench, bar or cable; the cleanest loaded spinal-flexion option."
+    },
+    {
+      "name": "Kettlebell Weighted Sit-Up",
+      "muscleGroup": "core",
+      "equipment": "kettlebell",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "kettlebell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Crunch",
+        "Dumbbell Weighted Crunch",
+        "Weighted Decline Sit-Up",
+        "Crunch",
+        "Lying Leg Raise",
+        "Plank"
+      ],
+      "rationale": "A chest- or overhead-held kettlebell loads full-ROM trunk flexion when a kettlebell is the only implement; same hip-flexor caveat as the decline sit-up."
+    },
+    {
+      "name": "Barbell Rollout",
+      "muscleGroup": "core",
+      "equipment": "barbell",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "barbell"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Cable Crunch",
+        "Weighted Decline Sit-Up",
+        "Dumbbell Weighted Crunch",
+        "Plank",
+        "Crunch"
+      ],
+      "rationale": "Rolling a loaded barbell out and back forces a maximal eccentric anti-extension contraction of the whole rectus; progression is leverage/ROM-based, not plate-microloadable."
+    },
+    {
+      "name": "Lying Leg Raise",
+      "muscleGroup": "core",
+      "equipment": "bodyweight",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Hanging Leg Raise",
+        "Crunch",
+        "Plank",
+        "Dumbbell Weighted Crunch"
+      ],
+      "rationale": "Floor-based lower-rectus flexion needing zero equipment; regresses the hanging version while keeping the hip-flexion-plus-posterior-tilt pattern that biases the lower abs."
+    },
+    {
+      "name": "Crunch",
+      "muscleGroup": "core",
+      "equipment": "bodyweight",
+      "pattern": "core",
+      "role": "isolation",
+      "requires": [
+        "bodyweight"
+      ],
+      "repBias": "high",
+      "substitutions": [
+        "Lying Leg Raise",
+        "Plank",
+        "Cable Crunch",
+        "Dumbbell Weighted Crunch"
+      ],
+      "rationale": "The canonical zero-equipment concentric spinal-flexion isolation for the upper rectus; the pure bodyweight mirror of the Cable Crunch."
+    }
+  ],
+  "presets": [
+    {
+      "id": "dumbbells",
+      "category": "dumbbell",
+      "name": "Adjustable dumbbells",
+      "label": "Dumbbells",
+      "capability": "dumbbell",
+      "unlocks": "Presses, rows, curls, lunges",
+      "group": "Free weights"
+    },
+    {
+      "id": "barbell",
+      "category": "barbell",
+      "name": "Barbell",
+      "label": "Barbell",
+      "capability": "barbell",
+      "unlocks": "Squats, deadlifts, bench, rows",
+      "group": "Free weights"
+    },
+    {
+      "id": "kettlebell",
+      "category": "kettlebell",
+      "name": "Kettlebell",
+      "label": "Kettlebell",
+      "capability": "kettlebell",
+      "unlocks": "Swings, goblet squats, carries",
+      "group": "Free weights"
+    },
+    {
+      "id": "band",
+      "category": "other",
+      "name": "Resistance bands",
+      "label": "Resistance bands",
+      "capability": "band",
+      "unlocks": "Banded pulldowns, presses, rows, raises",
+      "group": "Free weights"
+    },
+    {
+      "id": "smith",
+      "category": "machine",
+      "name": "Smith machine",
+      "label": "Smith machine",
+      "capability": "smith",
+      "unlocks": "Guided squats & presses",
+      "group": "Machines"
+    },
+    {
+      "id": "cable",
+      "category": "cable",
+      "name": "Cable machine",
+      "label": "Cable machine / crossover",
+      "capability": "cable",
+      "unlocks": "Pulldowns, rows, flyes, pushdowns",
+      "group": "Machines"
+    },
+    {
+      "id": "pulldown",
+      "category": "machine",
+      "name": "Lat pulldown",
+      "label": "Lat pulldown",
+      "capability": "pulldown",
+      "unlocks": "Vertical pull without a bar",
+      "group": "Machines"
+    },
+    {
+      "id": "leg-press",
+      "category": "machine",
+      "name": "Leg press machine",
+      "label": "Leg press",
+      "capability": "leg-press",
+      "unlocks": "Heavy quad work, spine-friendly",
+      "group": "Machines"
+    },
+    {
+      "id": "leg-curl",
+      "category": "machine",
+      "name": "Leg curl machine",
+      "label": "Leg curl",
+      "capability": "leg-curl",
+      "unlocks": "Direct hamstring isolation",
+      "group": "Machines"
+    },
+    {
+      "id": "leg-extension",
+      "category": "machine",
+      "name": "Leg extension machine",
+      "label": "Leg extension",
+      "capability": "leg-extension",
+      "unlocks": "Direct quad isolation",
+      "group": "Machines"
+    },
+    {
+      "id": "shoulder-press-machine",
+      "category": "machine",
+      "name": "Shoulder press machine",
+      "label": "Shoulder press machine",
+      "capability": "shoulder-press-machine",
+      "unlocks": "Overhead pressing, guided",
+      "group": "Machines"
+    },
+    {
+      "id": "bench",
+      "category": "other",
+      "name": "Adjustable bench",
+      "label": "Adjustable bench",
+      "capability": "bench",
+      "unlocks": "Flat/incline pressing & support",
+      "group": "Bars & benches"
+    },
+    {
+      "id": "pullup-bar",
+      "category": "other",
+      "name": "Pull-up bar",
+      "label": "Pull-up bar",
+      "capability": "pullup-bar",
+      "unlocks": "Pull-ups & chin-ups",
+      "group": "Bars & benches"
+    }
+  ],
+  "fallback": {
+    "horizontal-push": [
+      "chest-iso"
+    ],
+    "vertical-push": [
+      "side-delt"
+    ],
+    "horizontal-pull": [
+      "vertical-pull"
+    ],
+    "vertical-pull": [
+      "horizontal-pull"
+    ],
+    "squat": [
+      "quad-iso"
+    ],
+    "hinge": [
+      "ham-iso"
+    ],
+    "chest-iso": [
+      "horizontal-push"
+    ],
+    "side-delt": [
+      "vertical-push"
+    ],
+    "rear-delt": [],
+    "biceps": [],
+    "triceps": [],
+    "quad-iso": [
+      "squat"
+    ],
+    "ham-iso": [
+      "hinge"
+    ],
+    "calf": [],
+    "core": []
+  },
+  "spreads": {
+    "1": [
+      1
+    ],
+    "2": [
+      1,
+      4
+    ],
+    "3": [
+      1,
+      3,
+      5
+    ],
+    "4": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "5": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "6": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "splits": [
+    {
+      "splitName": "Full Body",
+      "days": [
+        {
+          "label": "Full Body A",
+          "focus": "Whole-body compounds + a little isolation",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push",
+                "side-delt"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge",
+                "ham-iso"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps",
+                "triceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "splitName": "Full Body",
+      "days": [
+        {
+          "label": "Full Body A",
+          "focus": "Whole-body compounds + a little isolation",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push",
+                "side-delt"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge",
+                "ham-iso"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps",
+                "triceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Full Body B",
+          "focus": "Whole-body compounds + a little isolation",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push",
+                "side-delt"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge",
+                "ham-iso"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps",
+                "triceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "splitName": "Full Body",
+      "days": [
+        {
+          "label": "Full Body A",
+          "focus": "Whole-body training three times a week",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push",
+                "side-delt"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge",
+                "ham-iso"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps",
+                "triceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Full Body B",
+          "focus": "Whole-body training three times a week",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push",
+                "side-delt"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge",
+                "ham-iso"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps",
+                "triceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Full Body C",
+          "focus": "Whole-body training three times a week",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push",
+                "side-delt"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge",
+                "ham-iso"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps",
+                "triceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "splitName": "Upper/Lower",
+      "days": [
+        {
+          "label": "Upper A",
+          "focus": "Push + pull upper body",
+          "slots": [
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "vertical-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "side-delt"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "triceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "chest-iso"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Lower A",
+          "focus": "Squat-led legs",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "ham-iso"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "quad-iso"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "calf"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Upper B",
+          "focus": "Push + pull upper body",
+          "slots": [
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "vertical-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "side-delt"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "triceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "chest-iso"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Lower B",
+          "focus": "Hinge-led legs",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "ham-iso"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "quad-iso"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "calf"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "splitName": "Push/Pull/Legs + Upper/Lower",
+      "days": [
+        {
+          "label": "Push",
+          "focus": "Chest, shoulders, triceps",
+          "slots": [
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "chest-iso"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "side-delt"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "triceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "triceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Pull",
+          "focus": "Back, rear delts, biceps",
+          "slots": [
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "vertical-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "rear-delt"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Legs",
+          "focus": "Quads, hamstrings, calves",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "ham-iso"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "quad-iso",
+                "squat"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "calf"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Upper",
+          "focus": "Upper-body volume top-up",
+          "slots": [
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "vertical-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "side-delt"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "triceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "chest-iso"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Lower",
+          "focus": "Lower-body volume top-up",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "ham-iso"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "quad-iso"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "calf"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "splitName": "Push/Pull/Legs ×2",
+      "days": [
+        {
+          "label": "Push A",
+          "focus": "Chest, shoulders, triceps",
+          "slots": [
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "chest-iso"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "side-delt"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "triceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "triceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Pull A",
+          "focus": "Back, rear delts, biceps",
+          "slots": [
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "vertical-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "rear-delt"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Legs A",
+          "focus": "Quads, hamstrings, calves",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "ham-iso"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "quad-iso",
+                "squat"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "calf"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Push B",
+          "focus": "Chest, shoulders, triceps",
+          "slots": [
+            {
+              "muscle": "chest",
+              "patterns": [
+                "horizontal-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "vertical-push"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "chest",
+              "patterns": [
+                "chest-iso"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "side-delt"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "triceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "triceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Pull B",
+          "focus": "Back, rear delts, biceps",
+          "slots": [
+            {
+              "muscle": "back",
+              "patterns": [
+                "horizontal-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "back",
+              "patterns": [
+                "vertical-pull"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "shoulders",
+              "patterns": [
+                "rear-delt"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "arms",
+              "patterns": [
+                "biceps"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        },
+        {
+          "label": "Legs B",
+          "focus": "Quads, hamstrings, calves",
+          "slots": [
+            {
+              "muscle": "legs",
+              "patterns": [
+                "squat"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "hinge"
+              ],
+              "role": "compound"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "ham-iso"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "quad-iso",
+                "squat"
+              ],
+              "role": "isolation",
+              "optional": true
+            },
+            {
+              "muscle": "legs",
+              "patterns": [
+                "calf"
+              ],
+              "role": "isolation"
+            },
+            {
+              "muscle": "core",
+              "patterns": [
+                "core"
+              ],
+              "role": "isolation",
+              "optional": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

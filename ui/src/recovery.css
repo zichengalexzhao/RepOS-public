@@ -1,0 +1,12 @@
+.oura-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.oura-card>div:first-child{flex:1 1 320px;min-width:0}
+.oura-card.is-connected h2{display:flex;align-items:center;gap:9px}
+.oura-card.is-connected h2::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.oura-card p{margin-top:6px;max-width:76ch;line-height:1.5}
+.oura-actions{display:grid;gap:12px;width:100%}
+.oura-actions:empty{display:none}
+.oura-actions button{min-height:44px;padding-inline:18px;white-space:nowrap}
+@media(min-width:820px){
+  .oura-card{padding:20px 24px}
+  .oura-actions{width:auto;grid-auto-flow:column}
+}

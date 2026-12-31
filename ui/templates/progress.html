@@ -1,0 +1,68 @@
+<main class="relative flex min-h-0 flex-1 flex-col overflow-hidden">
+<div class="mx-auto h-full w-full max-w-md overflow-y-auto px-4 pb-24 xl:hidden" style="padding-top: calc(env(safe-area-inset-top) + 18px);"><h1 class="mb-4 font-display text-3xl font-black tracking-tight">Trends &amp; records</h1>
+<div class="rounded-card border border-line bg-card p-5">
+<div class="flex items-end justify-between">
+<div><h2 class="caption">Bodyweight</h2>
+<div class="mt-1 flex items-baseline gap-1.5"><span class="font-display text-num-lg font-black tabular-nums tracking-[-1px]">{latest}</span><span class="text-sm font-semibold text-ink-3">{unit}</span>
+</div>
+</div><span class="text-sm font-bold tabular-nums text-ink-2">{delta}</span>
+</div>
+<div class="mt-3 flex gap-2">
+<div aria-hidden="true" class="relative h-[120px] w-10 flex-none text-right text-label tabular-nums text-ink-3"><span class="absolute right-0 -translate-y-1/2" style="top: {highpct}%;">{high}</span><span class="absolute right-0 -translate-y-1/2" style="top: {lowpct}%;">{low}</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="relative h-[120px]"><svg aria-label="{description}" class="absolute inset-0 h-full w-full overflow-visible text-accent-mark" preserveAspectRatio="none" role="img" viewBox="0 0 600 140"><defs><lineargradient id="bwfill-phone" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="currentColor" stop-opacity="0.26"></stop><stop offset="100%" stop-color="currentColor" stop-opacity="0"></stop></lineargradient></defs><line class="stroke-chart-grid" stroke-width="1" vector-effect="non-scaling-stroke" x1="0" x2="600" y1="{highy}" y2="{highy}"></line><line class="stroke-chart-grid" stroke-width="1" vector-effect="non-scaling-stroke" x1="0" x2="600" y1="{lowy}" y2="{lowy}"></line><path d="{line} L586 140 L14 140 Z" fill="url(#bwfill-phone)"></path><path d="{line}" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" vector-effect="non-scaling-stroke"></path></svg>{dots}</div>
+<div aria-hidden="true" class="mt-1.5 flex justify-between text-label tabular-nums text-ink-3"><span>{from}</span><span>{to}</span>
+</div>
+</div>
+</div>
+<div class="mt-3">
+<div class="flex gap-2"><input aria-label="Today's bodyweight in {unit}" class="field h-11 flex-1" inputmode="decimal" name="bw0" placeholder="Log today's weight ({unit})" value=""/><button class="btn-primary" disabled data-do="bw:0">Save</button>
+</div>
+</div>
+</div><a class="mt-3 flex min-h-11 items-center gap-3.5 rounded-[15px] border border-line bg-card px-4 py-3.5 transition-colors hover:border-line-strong active:bg-press" href="/recovery"><span class="min-w-0 flex-1"><span class="block font-display text-[15px] font-bold">Sleep &amp; readiness</span><span class="block text-meta text-ink-3">Your Oura recovery next to your training.</span></span><span aria-hidden="true" class="text-xl text-ink-3">›</span></a><h2 class="section-title mt-6">Personal records</h2>
+<div class="flex flex-col gap-2">{records}</div><h2 class="section-title mt-6">Recent sessions</h2>
+<div class="flex flex-col gap-2">{recent}</div>
+</div>
+<div class="hidden h-full xl:flex xl:flex-col">
+<div class="flex h-[78px] flex-shrink-0 items-center border-b border-line px-8"><h1 class="font-display text-2xl font-black tracking-tight">Trends &amp; records</h1>
+</div>
+<div class="flex-1 overflow-y-auto p-6">
+<div class="grid grid-cols-[1.6fr_1fr] gap-4">
+<div class="rounded-card border border-line bg-card p-5">
+<div class="flex items-end justify-between">
+<div><h2 class="caption">Bodyweight</h2>
+<div class="mt-1 flex items-baseline gap-1.5"><span class="font-display text-num-lg font-black tabular-nums tracking-[-1px]">{latest}</span><span class="text-sm font-semibold text-ink-3">{unit}</span>
+</div>
+</div><span class="text-sm font-bold tabular-nums text-ink-2">{delta}</span>
+</div>
+<div class="mt-3 flex gap-2">
+<div aria-hidden="true" class="relative h-[120px] w-10 flex-none text-right text-label tabular-nums text-ink-3"><span class="absolute right-0 -translate-y-1/2" style="top: {highpct}%;">{high}</span><span class="absolute right-0 -translate-y-1/2" style="top: {lowpct}%;">{low}</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="relative h-[120px]"><svg aria-label="{description}" class="absolute inset-0 h-full w-full overflow-visible text-accent-mark" preserveAspectRatio="none" role="img" viewBox="0 0 600 140"><defs><lineargradient id="bwfill-desk" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="currentColor" stop-opacity="0.26"></stop><stop offset="100%" stop-color="currentColor" stop-opacity="0"></stop></lineargradient></defs><line class="stroke-chart-grid" stroke-width="1" vector-effect="non-scaling-stroke" x1="0" x2="600" y1="{highy}" y2="{highy}"></line><line class="stroke-chart-grid" stroke-width="1" vector-effect="non-scaling-stroke" x1="0" x2="600" y1="{lowy}" y2="{lowy}"></line><path d="{line} L586 140 L14 140 Z" fill="url(#bwfill-desk)"></path><path d="{line}" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" vector-effect="non-scaling-stroke"></path></svg>{dots}</div>
+<div aria-hidden="true" class="mt-1.5 flex justify-between text-label tabular-nums text-ink-3"><span>{from}</span><span>{to}</span>
+</div>
+</div>
+</div>
+<div class="mt-3">
+<div class="flex gap-2"><input aria-label="Today's bodyweight in {unit}" class="field h-11 flex-1" inputmode="decimal" name="bw1" placeholder="Log today's weight ({unit})" value=""/><button class="btn-primary" disabled data-do="bw:1">Save</button>
+</div>
+</div>
+</div>
+<div class="rounded-card border border-line bg-card p-5"><h2 class="caption">Weekly volume</h2>
+<div class="mt-1 flex items-baseline gap-1.5"><span class="font-display text-num-lg font-black tabular-nums tracking-[-1px]">{volume}</span><span class="text-sm font-semibold text-ink-3">{unit}<!----> this week</span>
+</div>
+<div aria-hidden="true" class="mt-3.5 flex h-[120px] items-end gap-2.5">{bars}</div>
+</div>
+</div>
+<div class="mt-4 grid grid-cols-2 gap-4">
+<div><h2 class="section-title mb-3">Personal records</h2>
+<div class="flex flex-col gap-2">{records}</div>
+</div>
+<div><h2 class="section-title mb-3">Recent sessions</h2>
+<div class="flex flex-col gap-2">{recent}</div>
+</div>
+</div>
+</div>
+</div></main>
