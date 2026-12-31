@@ -55,10 +55,3 @@ npm install --no-save --package-lock=false playwright
 npx playwright install chromium
 ops/review test
 ```
-
-## Project notes
-
-This is a curated public snapshot. Updates are reviewed before publication.
-The included Archivo and Hanken Grotesk fonts have their own OFL notices
-in `src/train/fonts`. The [Tailwind CSS notice](third-party/tailwindcss/LICENSE.txt)
-applies only to Tailwind CSS.
