@@ -185,6 +185,9 @@ impl App {
         "count":if d.is_null(){"Recover &amp; refuel".into()}else{format!("{} planned",plural(rows(&d["items"]).len(),"exercise"))},
         "body":page};
         let mut result = tpl(shell, &vars);
+        if self.path() == "/coach" {
+            result.push_str(concat!("<style>", include_str!("coach.css"), "</style>"));
+        }
         if matches!(self.path(), "/settings" | "/settings/trainer")
             && self.data["coach"]["available"].is_boolean()
         {

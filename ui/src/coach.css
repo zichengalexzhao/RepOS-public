@@ -1,0 +1,17 @@
+.coach-plan { overflow-wrap: anywhere; }
+@media (min-width: 40rem) {
+  .coach-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 60rem) {
+  .coach-actions, .coach-checkin, .coach-week {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .coach-checkin {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  }
+}
+@media (min-width: 80rem) {
+  .coach-plan { padding-inline: 8px; }
+}

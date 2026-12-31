@@ -35,6 +35,18 @@ async function run(browser){
           await page.getByRole('navigation',{name:'Main'}).filter({visible:true}).waitFor()
           assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),path)
         }
+        if(path==='/coach' && process.env.REPOS_PORT==='3783'){
+          const week=page.locator('.coach-week')
+          const [first,second]=await week.locator(':scope > *').evaluateAll(cards=>
+            cards.slice(0,2).map(card=>card.getBoundingClientRect().toJSON()))
+          if(width>=960){
+            const main=await page.locator('main:visible').boundingBox()
+            assert((await week.boundingBox()).width>main.width*0.85,'Coach should fill the workspace')
+            assert(first.top===second.top && first.right<second.left,'Desktop workout columns')
+          }else{
+            assert(first.bottom<second.top,'Mobile workouts stack')
+          }
+        }
         await save((path.slice(1)||'train').replaceAll('/','-')+'-'+width)
       }
       console.log('Rendered 12 routes at',width,theme)
